@@ -1,0 +1,123 @@
+{
+  "record_doi": "10.5281/zenodo.17530624",
+  "source_archive_sha256": "1cf0fb8815963bd8ce3e1885c4919906ae57f9b25a48f0f0e5df6c64462dba59",
+  "log_reported": "Aborted, communication lost, good data until 417m only downcast",
+  "bottle_log_entries_after_header": [
+    "RESET Aug 13 2025 14:54:23"
+  ],
+  "calibration_expanded_uncertainty_degC": null,
+  "event": {
+    "station": "01",
+    "cast": "01",
+    "utc": "2025-08-13T14:57:23.734Z",
+    "pressure_dbar": "9.0",
+    "scan_count": "4267.0",
+    "latitude_csv": "84.74423",
+    "longitude_csv": "4.65305",
+    "pump": "1.0",
+    "row_number": 46,
+    "row_sha256": "af3f7f59bb86854da07059b48d99f6acdf1dc05e353d638ca80e48a7096c99de",
+    "csv_sha256": "f641b3ede1e96259c3f5a70bab7cc896ff7b3ccfd819961f439d45df5678c0fc",
+    "xmlcon_sha256": "ef5910051fdaf99c86b5e18983c4aa83a8b66368ef425b7da319f49429b089f2",
+    "raw_hex_sha256": "bfae5b62a92cfc90052ded419d65227f808871298ffd8f6ad6bc446ae26d0cc4",
+    "channels": [
+      {
+        "channel": "T1",
+        "serial": "5986",
+        "calibration_date": "2024-11-05",
+        "coefficients": {
+          "G": "4.32006975e-003",
+          "H": "6.35502541e-004",
+          "I": "2.21212520e-005",
+          "J": "2.11498967e-006",
+          "F0": "1000.000",
+          "Slope": "1.00000000",
+          "Offset": "0.0000"
+        },
+        "coefficient_sha256": "94294a8ee0f47876a5ae7e253f8f86201f6a18237ad9503650e66d69e77dbc2c",
+        "value_degC": "-1.1719",
+        "quality_flag": 0
+      },
+      {
+        "channel": "T2",
+        "serial": "6385",
+        "calibration_date": "2024-11-05",
+        "coefficients": {
+          "G": "4.34824283e-003",
+          "H": "6.37602805e-004",
+          "I": "2.21861259e-005",
+          "J": "2.08119977e-006",
+          "F0": "1000.000",
+          "Slope": "1.00000000",
+          "Offset": "0.0000"
+        },
+        "coefficient_sha256": "3e08f35fcd4a8ab23a88020908aefe0b1d36d2ec227a4023d954f32c1eb13fc8",
+        "value_degC": "-1.3076",
+        "quality_flag": 0
+      }
+    ],
+    "delta_degC": "0.1357",
+    "alarm_degC": "0.0100",
+    "comparison": "difference_at_or_above_alarm"
+  },
+  "control": {
+    "station": "01",
+    "cast": "01",
+    "utc": "2025-08-13T14:57:51.218Z",
+    "pressure_dbar": "9.2",
+    "scan_count": "4926.0",
+    "latitude_csv": "84.74425",
+    "longitude_csv": "4.65289",
+    "pump": "1.0",
+    "row_number": 47,
+    "row_sha256": "19025075427cc84bba93b55ef645fe9f4b5f6ef41dabc4f409d4860862a634e8",
+    "csv_sha256": "f641b3ede1e96259c3f5a70bab7cc896ff7b3ccfd819961f439d45df5678c0fc",
+    "xmlcon_sha256": "ef5910051fdaf99c86b5e18983c4aa83a8b66368ef425b7da319f49429b089f2",
+    "raw_hex_sha256": "bfae5b62a92cfc90052ded419d65227f808871298ffd8f6ad6bc446ae26d0cc4",
+    "channels": [
+      {
+        "channel": "T1",
+        "serial": "5986",
+        "calibration_date": "2024-11-05",
+        "coefficients": {
+          "G": "4.32006975e-003",
+          "H": "6.35502541e-004",
+          "I": "2.21212520e-005",
+          "J": "2.11498967e-006",
+          "F0": "1000.000",
+          "Slope": "1.00000000",
+          "Offset": "0.0000"
+        },
+        "coefficient_sha256": "94294a8ee0f47876a5ae7e253f8f86201f6a18237ad9503650e66d69e77dbc2c",
+        "value_degC": "-1.2984",
+        "quality_flag": 0
+      },
+      {
+        "channel": "T2",
+        "serial": "6385",
+        "calibration_date": "2024-11-05",
+        "coefficients": {
+          "G": "4.34824283e-003",
+          "H": "6.37602805e-004",
+          "I": "2.21861259e-005",
+          "J": "2.08119977e-006",
+          "F0": "1000.000",
+          "Slope": "1.00000000",
+          "Offset": "0.0000"
+        },
+        "coefficient_sha256": "3e08f35fcd4a8ab23a88020908aefe0b1d36d2ec227a4023d954f32c1eb13fc8",
+        "value_degC": "-1.2907",
+        "quality_flag": 0
+      }
+    ],
+    "delta_degC": "0.0077",
+    "alarm_degC": "0.0100",
+    "comparison": "difference_below_alarm"
+  },
+  "profile_counts": {
+    "total_rows": 2052,
+    "eligible": 1986,
+    "at_or_above_alarm": 5,
+    "below_alarm": 1981
+  }
+}

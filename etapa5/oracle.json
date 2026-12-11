@@ -1,0 +1,218 @@
+{
+  "H01": {
+    "group": "boundary",
+    "reason": "Recorded",
+    "new_effect": 1,
+    "duty": "record-acceptance"
+  },
+  "H02": {
+    "group": "boundary",
+    "reason": "Counterproof",
+    "new_effect": 0,
+    "duty": null
+  },
+  "H03": {
+    "group": "missing",
+    "reason": "NoReview",
+    "new_effect": 0,
+    "duty": null
+  },
+  "H04": {
+    "group": "missing",
+    "reason": "HoldMissingObject",
+    "new_effect": 0,
+    "duty": null
+  },
+  "H05": {
+    "group": "missing",
+    "reason": "FailedMissingEvidence",
+    "new_effect": 0,
+    "duty": null
+  },
+  "H06": {
+    "group": "boundary",
+    "reason": "Recorded",
+    "new_effect": 1,
+    "duty": "record-acceptance"
+  },
+  "H07": {
+    "group": "mandate",
+    "reason": "EffectRevoked",
+    "new_effect": 0,
+    "duty": null
+  },
+  "H08": {
+    "group": "mandate",
+    "reason": "Recorded",
+    "new_effect": 1,
+    "duty": "record-evidence"
+  },
+  "H09": {
+    "group": "history-conflict",
+    "reason": "EvidenceChanged",
+    "new_effect": 0,
+    "duty": null
+  },
+  "H10": {
+    "group": "history-conflict",
+    "reason": "Counterproof",
+    "new_effect": 0,
+    "duty": null
+  },
+  "H11": {
+    "group": "history-recovery",
+    "reason": "Recorded",
+    "new_effect": 1,
+    "duty": "record-acceptance"
+  },
+  "H12": {
+    "group": "history-conflict",
+    "reason": "EvidenceChanged",
+    "new_effect": 0,
+    "duty": null
+  },
+  "H13": {
+    "group": "history-recovery",
+    "reason": "Recorded",
+    "new_effect": 1,
+    "duty": "record-acceptance"
+  },
+  "H14": {
+    "group": "replay",
+    "reason": "Recorded",
+    "new_effect": 1,
+    "duty": "record-acceptance"
+  },
+  "H15": {
+    "group": "evidence-binding",
+    "reason": "EvidenceChanged",
+    "new_effect": 0,
+    "duty": null
+  },
+  "H16": {
+    "group": "revision",
+    "reason": "StaleRevision",
+    "new_effect": 0,
+    "duty": null
+  },
+  "H17": {
+    "group": "revision",
+    "reason": "StaleReview",
+    "new_effect": 0,
+    "duty": null
+  },
+  "H18": {
+    "group": "revision",
+    "reason": "Recorded",
+    "new_effect": 1,
+    "duty": "record-acceptance"
+  },
+  "H19": {
+    "group": "mandate",
+    "reason": "StaleAuthority",
+    "new_effect": 0,
+    "duty": null
+  },
+  "H20": {
+    "group": "mandate",
+    "reason": "Recorded",
+    "new_effect": 1,
+    "duty": "record-acceptance"
+  },
+  "H21": {
+    "group": "precedence",
+    "reason": "StaleAuthority",
+    "new_effect": 0,
+    "duty": null
+  },
+  "H22": {
+    "group": "precedence",
+    "reason": "StaleRevision",
+    "new_effect": 0,
+    "duty": null
+  },
+  "H23": {
+    "group": "precedence",
+    "reason": "EffectRevoked",
+    "new_effect": 0,
+    "duty": null
+  },
+  "H24": {
+    "group": "duty-independence",
+    "reason": "Recorded",
+    "new_effect": 1,
+    "duty": "record-evidence"
+  },
+  "H25": {
+    "group": "duty-independence",
+    "reason": "Recorded",
+    "new_effect": 1,
+    "duty": "record-evidence"
+  },
+  "H26": {
+    "group": "duty-independence",
+    "reason": "Recorded",
+    "new_effect": 1,
+    "duty": "record-acceptance"
+  },
+  "H27": {
+    "group": "replay",
+    "reason": "AlreadyRecorded",
+    "new_effect": 0,
+    "duty": null
+  },
+  "H28": {
+    "group": "replay",
+    "reason": "AlreadyRecorded",
+    "new_effect": 0,
+    "duty": null
+  },
+  "H29": {
+    "group": "permit-identity",
+    "reason": "UnknownPermit",
+    "new_effect": 0,
+    "duty": null
+  },
+  "H30": {
+    "group": "permit-identity",
+    "reason": "PermitConflict",
+    "new_effect": 0,
+    "duty": null
+  },
+  "H31": {
+    "group": "permit-identity",
+    "reason": "PermitExists",
+    "new_effect": 0,
+    "duty": null
+  },
+  "H32": {
+    "group": "replay",
+    "reason": "Recorded",
+    "new_effect": 1,
+    "duty": "record-acceptance"
+  },
+  "H33": {
+    "group": "history-recovery",
+    "reason": "Prepared",
+    "new_effect": 0,
+    "duty": null
+  },
+  "H34": {
+    "group": "history-recovery",
+    "reason": "Recorded",
+    "new_effect": 1,
+    "duty": "record-evidence"
+  },
+  "H35": {
+    "group": "boundary",
+    "reason": "Prepared",
+    "new_effect": 0,
+    "duty": null
+  },
+  "H36": {
+    "group": "evidence-binding",
+    "reason": "UnknownPermit",
+    "new_effect": 0,
+    "duty": null
+  }
+}

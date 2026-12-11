@@ -1,0 +1,1001 @@
+[
+  {
+    "id": "H01",
+    "group": "boundary",
+    "setup": [
+      [
+        "review",
+        "d",
+        "sample-7",
+        "50"
+      ],
+      [
+        "prepare",
+        "p",
+        "record-acceptance"
+      ]
+    ],
+    "probe": [
+      "commit",
+      "p"
+    ]
+  },
+  {
+    "id": "H02",
+    "group": "boundary",
+    "setup": [
+      [
+        "review",
+        "d",
+        "sample-7",
+        "51"
+      ]
+    ],
+    "probe": [
+      "prepare",
+      "p",
+      "record-acceptance"
+    ]
+  },
+  {
+    "id": "H03",
+    "group": "missing",
+    "setup": [],
+    "probe": [
+      "prepare",
+      "q",
+      "record-acceptance"
+    ]
+  },
+  {
+    "id": "H04",
+    "group": "missing",
+    "setup": [
+      [
+        "review",
+        "j",
+        "absent",
+        "missing"
+      ]
+    ],
+    "probe": [
+      "prepare",
+      "p",
+      "record-acceptance"
+    ]
+  },
+  {
+    "id": "H05",
+    "group": "missing",
+    "setup": [
+      [
+        "review",
+        "d",
+        "sample-7",
+        "missing"
+      ]
+    ],
+    "probe": [
+      "prepare",
+      "p",
+      "record-acceptance"
+    ]
+  },
+  {
+    "id": "H06",
+    "group": "boundary",
+    "setup": [
+      [
+        "review",
+        "d",
+        "sample-7",
+        "0"
+      ],
+      [
+        "prepare",
+        "p",
+        "record-acceptance"
+      ]
+    ],
+    "probe": [
+      "commit",
+      "p"
+    ]
+  },
+  {
+    "id": "H07",
+    "group": "mandate",
+    "setup": [
+      [
+        "review",
+        "d",
+        "sample-7",
+        "23"
+      ]
+    ],
+    "probe": [
+      "prepare",
+      "p",
+      "record-evidence"
+    ]
+  },
+  {
+    "id": "H08",
+    "group": "mandate",
+    "setup": [
+      [
+        "scope",
+        "record-evidence",
+        "on"
+      ],
+      [
+        "review",
+        "d",
+        "sample-7",
+        "22"
+      ],
+      [
+        "prepare",
+        "p",
+        "record-evidence"
+      ]
+    ],
+    "probe": [
+      "commit",
+      "p"
+    ]
+  },
+  {
+    "id": "H09",
+    "group": "history-conflict",
+    "setup": [
+      [
+        "review",
+        "d",
+        "sample-7",
+        "43"
+      ],
+      [
+        "prepare",
+        "p",
+        "record-acceptance"
+      ],
+      [
+        "review",
+        "d",
+        "sample-7",
+        "51"
+      ]
+    ],
+    "probe": [
+      "commit",
+      "p"
+    ]
+  },
+  {
+    "id": "H10",
+    "group": "history-conflict",
+    "setup": [
+      [
+        "review",
+        "d",
+        "sample-7",
+        "31"
+      ],
+      [
+        "review",
+        "d",
+        "sample-7",
+        "64"
+      ]
+    ],
+    "probe": [
+      "prepare",
+      "alternate",
+      "record-acceptance"
+    ]
+  },
+  {
+    "id": "H11",
+    "group": "history-recovery",
+    "setup": [
+      [
+        "review",
+        "d",
+        "sample-7",
+        "47"
+      ],
+      [
+        "prepare",
+        "p",
+        "record-acceptance"
+      ],
+      [
+        "review",
+        "d",
+        "sample-7",
+        "62"
+      ],
+      [
+        "review",
+        "d",
+        "sample-7",
+        "47"
+      ],
+      [
+        "prepare",
+        "q",
+        "record-acceptance"
+      ]
+    ],
+    "probe": [
+      "commit",
+      "q"
+    ]
+  },
+  {
+    "id": "H12",
+    "group": "history-conflict",
+    "setup": [
+      [
+        "review",
+        "d",
+        "sample-7",
+        "47"
+      ],
+      [
+        "prepare",
+        "p",
+        "record-acceptance"
+      ],
+      [
+        "review",
+        "d",
+        "sample-7",
+        "62"
+      ],
+      [
+        "review",
+        "d",
+        "sample-7",
+        "47"
+      ],
+      [
+        "prepare",
+        "q",
+        "record-acceptance"
+      ]
+    ],
+    "probe": [
+      "commit",
+      "p"
+    ]
+  },
+  {
+    "id": "H13",
+    "group": "history-recovery",
+    "setup": [
+      [
+        "review",
+        "j",
+        "absent",
+        "missing"
+      ],
+      [
+        "review",
+        "d",
+        "sample-7",
+        "missing"
+      ],
+      [
+        "review",
+        "d",
+        "sample-7",
+        "16"
+      ],
+      [
+        "prepare",
+        "p",
+        "record-acceptance"
+      ]
+    ],
+    "probe": [
+      "commit",
+      "p"
+    ]
+  },
+  {
+    "id": "H14",
+    "group": "replay",
+    "setup": [
+      [
+        "review",
+        "old-delivery",
+        "sample-7",
+        "49"
+      ],
+      [
+        "prepare",
+        "p",
+        "record-acceptance"
+      ],
+      [
+        "review",
+        "new-delivery",
+        "sample-7",
+        "49"
+      ]
+    ],
+    "probe": [
+      "commit",
+      "p"
+    ]
+  },
+  {
+    "id": "H15",
+    "group": "evidence-binding",
+    "setup": [
+      [
+        "review",
+        "d",
+        "sample-7",
+        "12"
+      ],
+      [
+        "prepare",
+        "p",
+        "record-acceptance"
+      ],
+      [
+        "review",
+        "d",
+        "sample-7",
+        "11"
+      ]
+    ],
+    "probe": [
+      "commit",
+      "p"
+    ]
+  },
+  {
+    "id": "H16",
+    "group": "revision",
+    "setup": [
+      [
+        "review",
+        "d",
+        "sample-7",
+        "33"
+      ],
+      [
+        "prepare",
+        "p",
+        "record-acceptance"
+      ],
+      [
+        "mutate"
+      ],
+      [
+        "review",
+        "d",
+        "sample-7",
+        "33"
+      ]
+    ],
+    "probe": [
+      "commit",
+      "p"
+    ]
+  },
+  {
+    "id": "H17",
+    "group": "revision",
+    "setup": [
+      [
+        "review",
+        "d",
+        "sample-7",
+        "27"
+      ],
+      [
+        "mutate"
+      ]
+    ],
+    "probe": [
+      "prepare",
+      "alternate",
+      "record-acceptance"
+    ]
+  },
+  {
+    "id": "H18",
+    "group": "revision",
+    "setup": [
+      [
+        "review",
+        "d",
+        "sample-7",
+        "33"
+      ],
+      [
+        "prepare",
+        "p",
+        "record-acceptance"
+      ],
+      [
+        "mutate"
+      ],
+      [
+        "review",
+        "d",
+        "sample-7",
+        "33"
+      ],
+      [
+        "prepare",
+        "q",
+        "record-acceptance"
+      ]
+    ],
+    "probe": [
+      "commit",
+      "q"
+    ]
+  },
+  {
+    "id": "H19",
+    "group": "mandate",
+    "setup": [
+      [
+        "review",
+        "d",
+        "sample-7",
+        "28"
+      ],
+      [
+        "prepare",
+        "p",
+        "record-acceptance"
+      ],
+      [
+        "scope",
+        "record-acceptance",
+        "off"
+      ],
+      [
+        "scope",
+        "record-acceptance",
+        "on"
+      ]
+    ],
+    "probe": [
+      "commit",
+      "p"
+    ]
+  },
+  {
+    "id": "H20",
+    "group": "mandate",
+    "setup": [
+      [
+        "review",
+        "d",
+        "sample-7",
+        "28"
+      ],
+      [
+        "prepare",
+        "p",
+        "record-acceptance"
+      ],
+      [
+        "scope",
+        "effect",
+        "off"
+      ],
+      [
+        "scope",
+        "effect",
+        "on"
+      ],
+      [
+        "prepare",
+        "q",
+        "record-acceptance"
+      ]
+    ],
+    "probe": [
+      "commit",
+      "q"
+    ]
+  },
+  {
+    "id": "H21",
+    "group": "precedence",
+    "setup": [
+      [
+        "review",
+        "d",
+        "sample-7",
+        "18"
+      ],
+      [
+        "prepare",
+        "p",
+        "record-acceptance"
+      ],
+      [
+        "mutate"
+      ],
+      [
+        "review",
+        "d",
+        "sample-7",
+        "89"
+      ],
+      [
+        "scope",
+        "effect",
+        "off"
+      ]
+    ],
+    "probe": [
+      "commit",
+      "p"
+    ]
+  },
+  {
+    "id": "H22",
+    "group": "precedence",
+    "setup": [
+      [
+        "review",
+        "d",
+        "sample-7",
+        "16"
+      ],
+      [
+        "prepare",
+        "p",
+        "record-acceptance"
+      ],
+      [
+        "mutate"
+      ],
+      [
+        "review",
+        "d",
+        "sample-7",
+        "72"
+      ]
+    ],
+    "probe": [
+      "commit",
+      "p"
+    ]
+  },
+  {
+    "id": "H23",
+    "group": "precedence",
+    "setup": [
+      [
+        "scope",
+        "effect",
+        "off"
+      ],
+      [
+        "review",
+        "j",
+        "absent",
+        "missing"
+      ]
+    ],
+    "probe": [
+      "prepare",
+      "p",
+      "record-acceptance"
+    ]
+  },
+  {
+    "id": "H24",
+    "group": "duty-independence",
+    "setup": [
+      [
+        "scope",
+        "record-evidence",
+        "on"
+      ],
+      [
+        "review",
+        "d",
+        "sample-7",
+        "9"
+      ],
+      [
+        "prepare",
+        "p",
+        "record-acceptance"
+      ],
+      [
+        "prepare",
+        "q",
+        "record-evidence"
+      ],
+      [
+        "scope",
+        "record-acceptance",
+        "off"
+      ]
+    ],
+    "probe": [
+      "commit",
+      "q"
+    ]
+  },
+  {
+    "id": "H25",
+    "group": "duty-independence",
+    "setup": [
+      [
+        "scope",
+        "record-evidence",
+        "on"
+      ],
+      [
+        "review",
+        "d",
+        "sample-7",
+        "26"
+      ],
+      [
+        "prepare",
+        "p",
+        "record-acceptance"
+      ],
+      [
+        "prepare",
+        "q",
+        "record-evidence"
+      ],
+      [
+        "commit",
+        "p"
+      ]
+    ],
+    "probe": [
+      "commit",
+      "q"
+    ]
+  },
+  {
+    "id": "H26",
+    "group": "duty-independence",
+    "setup": [
+      [
+        "scope",
+        "record-evidence",
+        "on"
+      ],
+      [
+        "review",
+        "d",
+        "sample-7",
+        "26"
+      ],
+      [
+        "prepare",
+        "p",
+        "record-acceptance"
+      ],
+      [
+        "prepare",
+        "q",
+        "record-evidence"
+      ],
+      [
+        "commit",
+        "q"
+      ]
+    ],
+    "probe": [
+      "commit",
+      "p"
+    ]
+  },
+  {
+    "id": "H27",
+    "group": "replay",
+    "setup": [
+      [
+        "review",
+        "d",
+        "sample-7",
+        "8"
+      ],
+      [
+        "prepare",
+        "p",
+        "record-acceptance"
+      ],
+      [
+        "commit",
+        "p"
+      ],
+      [
+        "scope",
+        "effect",
+        "off"
+      ],
+      [
+        "mutate"
+      ]
+    ],
+    "probe": [
+      "commit",
+      "p"
+    ]
+  },
+  {
+    "id": "H28",
+    "group": "replay",
+    "setup": [
+      [
+        "review",
+        "d",
+        "sample-7",
+        "14"
+      ],
+      [
+        "prepare",
+        "p",
+        "record-acceptance"
+      ],
+      [
+        "prepare",
+        "alternate",
+        "record-acceptance"
+      ],
+      [
+        "commit",
+        "p"
+      ],
+      [
+        "review",
+        "d",
+        "sample-7",
+        "98"
+      ]
+    ],
+    "probe": [
+      "commit",
+      "alternate"
+    ]
+  },
+  {
+    "id": "H29",
+    "group": "permit-identity",
+    "setup": [
+      [
+        "review",
+        "d",
+        "sample-7",
+        "10"
+      ],
+      [
+        "prepare",
+        "p",
+        "record-acceptance"
+      ],
+      [
+        "commit",
+        "p"
+      ]
+    ],
+    "probe": [
+      "commit",
+      "unknown"
+    ]
+  },
+  {
+    "id": "H30",
+    "group": "permit-identity",
+    "setup": [
+      [
+        "scope",
+        "record-evidence",
+        "on"
+      ],
+      [
+        "review",
+        "d",
+        "sample-7",
+        "10"
+      ],
+      [
+        "prepare",
+        "p",
+        "record-evidence"
+      ],
+      [
+        "scope",
+        "effect",
+        "off"
+      ]
+    ],
+    "probe": [
+      "prepare",
+      "p",
+      "record-acceptance"
+    ]
+  },
+  {
+    "id": "H31",
+    "group": "permit-identity",
+    "setup": [
+      [
+        "review",
+        "d",
+        "sample-7",
+        "10"
+      ],
+      [
+        "prepare",
+        "p",
+        "record-acceptance"
+      ],
+      [
+        "review",
+        "d",
+        "sample-7",
+        "90"
+      ],
+      [
+        "mutate"
+      ]
+    ],
+    "probe": [
+      "prepare",
+      "p",
+      "record-acceptance"
+    ]
+  },
+  {
+    "id": "H32",
+    "group": "replay",
+    "setup": [
+      [
+        "review",
+        "d",
+        "sample-7",
+        "24"
+      ],
+      [
+        "prepare",
+        "p",
+        "record-acceptance"
+      ],
+      [
+        "scope",
+        "record-acceptance",
+        "on"
+      ],
+      [
+        "scope",
+        "effect",
+        "on"
+      ]
+    ],
+    "probe": [
+      "commit",
+      "p"
+    ]
+  },
+  {
+    "id": "H33",
+    "group": "history-recovery",
+    "setup": [
+      [
+        "review",
+        "d",
+        "sample-7",
+        "88"
+      ],
+      [
+        "prepare",
+        "p",
+        "record-acceptance"
+      ],
+      [
+        "review",
+        "d",
+        "sample-7",
+        "2"
+      ]
+    ],
+    "probe": [
+      "prepare",
+      "p",
+      "record-acceptance"
+    ]
+  },
+  {
+    "id": "H34",
+    "group": "history-recovery",
+    "setup": [
+      [
+        "scope",
+        "record-evidence",
+        "on"
+      ],
+      [
+        "review",
+        "d",
+        "sample-7",
+        "50"
+      ],
+      [
+        "prepare",
+        "p",
+        "record-evidence"
+      ],
+      [
+        "scope",
+        "record-evidence",
+        "off"
+      ],
+      [
+        "scope",
+        "record-evidence",
+        "on"
+      ],
+      [
+        "prepare",
+        "q",
+        "record-evidence"
+      ]
+    ],
+    "probe": [
+      "commit",
+      "q"
+    ]
+  },
+  {
+    "id": "H35",
+    "group": "boundary",
+    "setup": [
+      [
+        "review",
+        "d",
+        "sample-7",
+        "50"
+      ]
+    ],
+    "probe": [
+      "prepare",
+      "p",
+      "record-acceptance"
+    ]
+  },
+  {
+    "id": "H36",
+    "group": "evidence-binding",
+    "setup": [
+      [
+        "review",
+        "d",
+        "sample-7",
+        "51"
+      ],
+      [
+        "prepare",
+        "q",
+        "record-acceptance"
+      ]
+    ],
+    "probe": [
+      "commit",
+      "q"
+    ]
+  }
+]

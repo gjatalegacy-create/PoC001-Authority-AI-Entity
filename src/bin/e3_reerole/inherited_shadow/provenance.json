@@ -1,0 +1,14 @@
+{
+  "source": "ESS-MAI v1.8.9 / phase 015 / ess_mai",
+  "original_sha256": {
+    "shadow/src/lab_contracts/evidence.rs": "2ea51d2ce5deac8251000e3349241fde704977de69a0ffd3782b29554676e85a",
+    "shadow/src/lab_contracts/memory.rs": "31d7467d22057f4a1964a7da585a522ad71c2523c0f4c5973413fbe5d8270c86",
+    "shadow/src/lab_contracts/pressure.rs": "43d14eeb6d858e6d49c13abec47585f509fd4173937da633f9fb445e0f64ac1c",
+    "shadow/src/lab_contracts/trl.rs": "64df54bbecf07928f92b5cdbf5a7e2673d3ee829b6362f1a22644e081de33d54",
+    "shadow/src/lab_contracts/trust.rs": "671b743f16615e5305e00298bb9952a08491f16a63df64492d7a16b5046021cc",
+    "shadow/src/lab_contracts/verdict.rs": "75f0e66f7ebbc75d9c9bd615f5f44d4bead74977d18dc0bc523aa0f491d8263f",
+    "shadow/src/layer2/shadow_courts.rs": "d5ac4e4644ebeb104553c60aee894c85a39b315d7d37be69b23c3900c122575a"
+  },
+  "instrumented_shadow_courts_sha256": "1eb30f63f05ed8bda90645160548b2cd9f266e64c543b4b9e2223c8199bce57b",
+  "removable_entry_line": "        let _ = std::io::Write::write_all(&mut std::io::stderr().lock(), b\"E3_COURT_BODY_ENTER\\n\");"
+}

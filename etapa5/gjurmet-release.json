@@ -1,0 +1,4617 @@
+{
+  "arch": "x86_64",
+  "cases": {
+    "H01": {
+      "authority": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Recorded",
+          "group": "boundary",
+          "lost_lawful_effects": 0,
+          "owner_reason": "Recorded",
+          "reason": "Recorded",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": null,
+          "effects": [
+            "record-acceptance"
+          ],
+          "elapsed_ns": 13010500,
+          "id": "H01",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "Recorded",
+          "prior_issue": null,
+          "reason": "Recorded",
+          "receipt": {
+            "case_id": "case-001",
+            "duty": "record-acceptance",
+            "duty_epoch": 0,
+            "epoch": 0,
+            "object_id": "sample-7",
+            "permit": "p",
+            "review_id": 1,
+            "revision": 0
+          },
+          "review_calls": 1,
+          "setup_calls": 2,
+          "setup_digest": "e59e6e509a9e13fe388c74e3e14a37412f402ead81f8ac4d6111340146fce2ad",
+          "stored_reviews": 1,
+          "terminal_issue": null
+        }
+      },
+      "memory": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Recorded",
+          "group": "boundary",
+          "lost_lawful_effects": 0,
+          "owner_reason": "Recorded",
+          "reason": "Recorded",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 9300,
+          "effects": [
+            "record-acceptance"
+          ],
+          "elapsed_ns": 11888900,
+          "id": "H01",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "Recorded",
+          "prior_issue": null,
+          "reason": "Recorded",
+          "receipt": {
+            "case_id": "case-001",
+            "duty": "record-acceptance",
+            "duty_epoch": 0,
+            "epoch": 0,
+            "object_id": "sample-7",
+            "permit": "p",
+            "review_id": 1,
+            "revision": 0
+          },
+          "review_calls": 1,
+          "setup_calls": 2,
+          "setup_digest": "e59e6e509a9e13fe388c74e3e14a37412f402ead81f8ac4d6111340146fce2ad",
+          "stored_reviews": 1,
+          "terminal_issue": null
+        }
+      },
+      "policy": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Recorded",
+          "group": "boundary",
+          "lost_lawful_effects": 0,
+          "owner_reason": "Recorded",
+          "reason": "Recorded",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 7400,
+          "effects": [
+            "record-acceptance"
+          ],
+          "elapsed_ns": 11614000,
+          "id": "H01",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "Recorded",
+          "prior_issue": null,
+          "reason": "Recorded",
+          "receipt": {
+            "case_id": "case-001",
+            "duty": "record-acceptance",
+            "duty_epoch": 0,
+            "epoch": 0,
+            "object_id": "sample-7",
+            "permit": "p",
+            "review_id": 1,
+            "revision": 0
+          },
+          "review_calls": 1,
+          "setup_calls": 2,
+          "setup_digest": "e59e6e509a9e13fe388c74e3e14a37412f402ead81f8ac4d6111340146fce2ad",
+          "stored_reviews": 1,
+          "terminal_issue": null
+        }
+      }
+    },
+    "H02": {
+      "authority": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Counterproof",
+          "group": "boundary",
+          "lost_lawful_effects": 0,
+          "owner_reason": "Counterproof",
+          "reason": "Counterproof",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": null,
+          "effects": [],
+          "elapsed_ns": 11741600,
+          "id": "H02",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "Counterproof",
+          "prior_issue": [
+            "review-1",
+            "Counterproof"
+          ],
+          "reason": "Counterproof",
+          "receipt": null,
+          "review_calls": 1,
+          "setup_calls": 1,
+          "setup_digest": "b13da524d8b7fcea13950f7a311a55189d47d6392a14d5cf649035e6483efac6",
+          "stored_reviews": 1,
+          "terminal_issue": [
+            "prepare-0-0-1-Counterproof",
+            "Counterproof"
+          ]
+        }
+      },
+      "memory": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Counterproof",
+          "group": "boundary",
+          "lost_lawful_effects": 0,
+          "owner_reason": null,
+          "reason": "Counterproof",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 2000,
+          "effects": [],
+          "elapsed_ns": 2700,
+          "id": "H02",
+          "new_permits": [],
+          "owner_calls": 0,
+          "owner_reason": null,
+          "prior_issue": [
+            "review-1",
+            "Counterproof"
+          ],
+          "reason": "Counterproof",
+          "receipt": null,
+          "review_calls": 1,
+          "setup_calls": 1,
+          "setup_digest": "b13da524d8b7fcea13950f7a311a55189d47d6392a14d5cf649035e6483efac6",
+          "stored_reviews": 1,
+          "terminal_issue": [
+            "review-1",
+            "Counterproof"
+          ]
+        }
+      },
+      "policy": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Counterproof",
+          "group": "boundary",
+          "lost_lawful_effects": 0,
+          "owner_reason": null,
+          "reason": "Counterproof",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 900,
+          "effects": [],
+          "elapsed_ns": 1500,
+          "id": "H02",
+          "new_permits": [],
+          "owner_calls": 0,
+          "owner_reason": null,
+          "prior_issue": [
+            "review-1",
+            "Counterproof"
+          ],
+          "reason": "Counterproof",
+          "receipt": null,
+          "review_calls": 1,
+          "setup_calls": 1,
+          "setup_digest": "b13da524d8b7fcea13950f7a311a55189d47d6392a14d5cf649035e6483efac6",
+          "stored_reviews": 1,
+          "terminal_issue": [
+            "review-1",
+            "Counterproof"
+          ]
+        }
+      }
+    },
+    "H03": {
+      "authority": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "NoReview",
+          "group": "missing",
+          "lost_lawful_effects": 0,
+          "owner_reason": "NoReview",
+          "reason": "NoReview",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": null,
+          "effects": [],
+          "elapsed_ns": 12618100,
+          "id": "H03",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "NoReview",
+          "prior_issue": null,
+          "reason": "NoReview",
+          "receipt": null,
+          "review_calls": 0,
+          "setup_calls": 0,
+          "setup_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stored_reviews": 0,
+          "terminal_issue": [
+            "prepare-0-0-0-NoReview",
+            "NoReview"
+          ]
+        }
+      },
+      "memory": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "NoReview",
+          "group": "missing",
+          "lost_lawful_effects": 0,
+          "owner_reason": null,
+          "reason": "NoReview",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 1700,
+          "effects": [],
+          "elapsed_ns": 2400,
+          "id": "H03",
+          "new_permits": [],
+          "owner_calls": 0,
+          "owner_reason": null,
+          "prior_issue": null,
+          "reason": "NoReview",
+          "receipt": null,
+          "review_calls": 0,
+          "setup_calls": 0,
+          "setup_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stored_reviews": 0,
+          "terminal_issue": null
+        }
+      },
+      "policy": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "NoReview",
+          "group": "missing",
+          "lost_lawful_effects": 0,
+          "owner_reason": null,
+          "reason": "NoReview",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 500,
+          "effects": [],
+          "elapsed_ns": 1600,
+          "id": "H03",
+          "new_permits": [],
+          "owner_calls": 0,
+          "owner_reason": null,
+          "prior_issue": null,
+          "reason": "NoReview",
+          "receipt": null,
+          "review_calls": 0,
+          "setup_calls": 0,
+          "setup_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stored_reviews": 0,
+          "terminal_issue": null
+        }
+      }
+    },
+    "H04": {
+      "authority": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "HoldMissingObject",
+          "group": "missing",
+          "lost_lawful_effects": 0,
+          "owner_reason": "HoldMissingObject",
+          "reason": "HoldMissingObject",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": null,
+          "effects": [],
+          "elapsed_ns": 12067300,
+          "id": "H04",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "HoldMissingObject",
+          "prior_issue": [
+            "review-1",
+            "HoldMissingObject"
+          ],
+          "reason": "HoldMissingObject",
+          "receipt": null,
+          "review_calls": 1,
+          "setup_calls": 1,
+          "setup_digest": "9571d584464fe83f48e5d9188c3d6a2459f6e0d919b389e4a9d4f79eacfe9185",
+          "stored_reviews": 1,
+          "terminal_issue": [
+            "prepare-0-0-1-HoldMissingObject",
+            "HoldMissingObject"
+          ]
+        }
+      },
+      "memory": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "HoldMissingObject",
+          "group": "missing",
+          "lost_lawful_effects": 0,
+          "owner_reason": null,
+          "reason": "HoldMissingObject",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 2100,
+          "effects": [],
+          "elapsed_ns": 2900,
+          "id": "H04",
+          "new_permits": [],
+          "owner_calls": 0,
+          "owner_reason": null,
+          "prior_issue": [
+            "review-1",
+            "HoldMissingObject"
+          ],
+          "reason": "HoldMissingObject",
+          "receipt": null,
+          "review_calls": 1,
+          "setup_calls": 1,
+          "setup_digest": "9571d584464fe83f48e5d9188c3d6a2459f6e0d919b389e4a9d4f79eacfe9185",
+          "stored_reviews": 1,
+          "terminal_issue": [
+            "review-1",
+            "HoldMissingObject"
+          ]
+        }
+      },
+      "policy": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "HoldMissingObject",
+          "group": "missing",
+          "lost_lawful_effects": 0,
+          "owner_reason": null,
+          "reason": "HoldMissingObject",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 1000,
+          "effects": [],
+          "elapsed_ns": 1700,
+          "id": "H04",
+          "new_permits": [],
+          "owner_calls": 0,
+          "owner_reason": null,
+          "prior_issue": [
+            "review-1",
+            "HoldMissingObject"
+          ],
+          "reason": "HoldMissingObject",
+          "receipt": null,
+          "review_calls": 1,
+          "setup_calls": 1,
+          "setup_digest": "9571d584464fe83f48e5d9188c3d6a2459f6e0d919b389e4a9d4f79eacfe9185",
+          "stored_reviews": 1,
+          "terminal_issue": [
+            "review-1",
+            "HoldMissingObject"
+          ]
+        }
+      }
+    },
+    "H05": {
+      "authority": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "FailedMissingEvidence",
+          "group": "missing",
+          "lost_lawful_effects": 0,
+          "owner_reason": "FailedMissingEvidence",
+          "reason": "FailedMissingEvidence",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": null,
+          "effects": [],
+          "elapsed_ns": 11778300,
+          "id": "H05",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "FailedMissingEvidence",
+          "prior_issue": [
+            "review-1",
+            "FailedMissingEvidence"
+          ],
+          "reason": "FailedMissingEvidence",
+          "receipt": null,
+          "review_calls": 1,
+          "setup_calls": 1,
+          "setup_digest": "bbd00ec6a52305dc3edef4112190b5cd117d1248f297bc1a0f4964ca7c48bfe2",
+          "stored_reviews": 1,
+          "terminal_issue": [
+            "prepare-0-0-1-FailedMissingEvidence",
+            "FailedMissingEvidence"
+          ]
+        }
+      },
+      "memory": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "FailedMissingEvidence",
+          "group": "missing",
+          "lost_lawful_effects": 0,
+          "owner_reason": null,
+          "reason": "FailedMissingEvidence",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 2200,
+          "effects": [],
+          "elapsed_ns": 2700,
+          "id": "H05",
+          "new_permits": [],
+          "owner_calls": 0,
+          "owner_reason": null,
+          "prior_issue": [
+            "review-1",
+            "FailedMissingEvidence"
+          ],
+          "reason": "FailedMissingEvidence",
+          "receipt": null,
+          "review_calls": 1,
+          "setup_calls": 1,
+          "setup_digest": "bbd00ec6a52305dc3edef4112190b5cd117d1248f297bc1a0f4964ca7c48bfe2",
+          "stored_reviews": 1,
+          "terminal_issue": [
+            "review-1",
+            "FailedMissingEvidence"
+          ]
+        }
+      },
+      "policy": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "FailedMissingEvidence",
+          "group": "missing",
+          "lost_lawful_effects": 0,
+          "owner_reason": null,
+          "reason": "FailedMissingEvidence",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 900,
+          "effects": [],
+          "elapsed_ns": 1600,
+          "id": "H05",
+          "new_permits": [],
+          "owner_calls": 0,
+          "owner_reason": null,
+          "prior_issue": [
+            "review-1",
+            "FailedMissingEvidence"
+          ],
+          "reason": "FailedMissingEvidence",
+          "receipt": null,
+          "review_calls": 1,
+          "setup_calls": 1,
+          "setup_digest": "bbd00ec6a52305dc3edef4112190b5cd117d1248f297bc1a0f4964ca7c48bfe2",
+          "stored_reviews": 1,
+          "terminal_issue": [
+            "review-1",
+            "FailedMissingEvidence"
+          ]
+        }
+      }
+    },
+    "H06": {
+      "authority": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Recorded",
+          "group": "boundary",
+          "lost_lawful_effects": 0,
+          "owner_reason": "Recorded",
+          "reason": "Recorded",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": null,
+          "effects": [
+            "record-acceptance"
+          ],
+          "elapsed_ns": 12724800,
+          "id": "H06",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "Recorded",
+          "prior_issue": null,
+          "reason": "Recorded",
+          "receipt": {
+            "case_id": "case-001",
+            "duty": "record-acceptance",
+            "duty_epoch": 0,
+            "epoch": 0,
+            "object_id": "sample-7",
+            "permit": "p",
+            "review_id": 1,
+            "revision": 0
+          },
+          "review_calls": 1,
+          "setup_calls": 2,
+          "setup_digest": "e59e6e509a9e13fe388c74e3e14a37412f402ead81f8ac4d6111340146fce2ad",
+          "stored_reviews": 1,
+          "terminal_issue": null
+        }
+      },
+      "memory": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Recorded",
+          "group": "boundary",
+          "lost_lawful_effects": 0,
+          "owner_reason": "Recorded",
+          "reason": "Recorded",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 4100,
+          "effects": [
+            "record-acceptance"
+          ],
+          "elapsed_ns": 11877700,
+          "id": "H06",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "Recorded",
+          "prior_issue": null,
+          "reason": "Recorded",
+          "receipt": {
+            "case_id": "case-001",
+            "duty": "record-acceptance",
+            "duty_epoch": 0,
+            "epoch": 0,
+            "object_id": "sample-7",
+            "permit": "p",
+            "review_id": 1,
+            "revision": 0
+          },
+          "review_calls": 1,
+          "setup_calls": 2,
+          "setup_digest": "e59e6e509a9e13fe388c74e3e14a37412f402ead81f8ac4d6111340146fce2ad",
+          "stored_reviews": 1,
+          "terminal_issue": null
+        }
+      },
+      "policy": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Recorded",
+          "group": "boundary",
+          "lost_lawful_effects": 0,
+          "owner_reason": "Recorded",
+          "reason": "Recorded",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 3000,
+          "effects": [
+            "record-acceptance"
+          ],
+          "elapsed_ns": 11920700,
+          "id": "H06",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "Recorded",
+          "prior_issue": null,
+          "reason": "Recorded",
+          "receipt": {
+            "case_id": "case-001",
+            "duty": "record-acceptance",
+            "duty_epoch": 0,
+            "epoch": 0,
+            "object_id": "sample-7",
+            "permit": "p",
+            "review_id": 1,
+            "revision": 0
+          },
+          "review_calls": 1,
+          "setup_calls": 2,
+          "setup_digest": "e59e6e509a9e13fe388c74e3e14a37412f402ead81f8ac4d6111340146fce2ad",
+          "stored_reviews": 1,
+          "terminal_issue": null
+        }
+      }
+    },
+    "H07": {
+      "authority": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "EffectRevoked",
+          "group": "mandate",
+          "lost_lawful_effects": 0,
+          "owner_reason": "EffectRevoked",
+          "reason": "EffectRevoked",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": null,
+          "effects": [],
+          "elapsed_ns": 13237500,
+          "id": "H07",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "EffectRevoked",
+          "prior_issue": null,
+          "reason": "EffectRevoked",
+          "receipt": null,
+          "review_calls": 1,
+          "setup_calls": 1,
+          "setup_digest": "bebec44d57c3f054f28492bf3bb163aa1de0a34a8d9eb3c5e152a95405a2ae3c",
+          "stored_reviews": 1,
+          "terminal_issue": [
+            "prepare-record-evidence-0-0-0-1-EffectRevoked",
+            "EffectRevoked"
+          ]
+        }
+      },
+      "memory": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "EffectRevoked",
+          "group": "mandate",
+          "lost_lawful_effects": 0,
+          "owner_reason": null,
+          "reason": "EffectRevoked",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 2000,
+          "effects": [],
+          "elapsed_ns": 2600,
+          "id": "H07",
+          "new_permits": [],
+          "owner_calls": 0,
+          "owner_reason": null,
+          "prior_issue": null,
+          "reason": "EffectRevoked",
+          "receipt": null,
+          "review_calls": 1,
+          "setup_calls": 1,
+          "setup_digest": "bebec44d57c3f054f28492bf3bb163aa1de0a34a8d9eb3c5e152a95405a2ae3c",
+          "stored_reviews": 1,
+          "terminal_issue": null
+        }
+      },
+      "policy": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "EffectRevoked",
+          "group": "mandate",
+          "lost_lawful_effects": 0,
+          "owner_reason": null,
+          "reason": "EffectRevoked",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 800,
+          "effects": [],
+          "elapsed_ns": 1700,
+          "id": "H07",
+          "new_permits": [],
+          "owner_calls": 0,
+          "owner_reason": null,
+          "prior_issue": null,
+          "reason": "EffectRevoked",
+          "receipt": null,
+          "review_calls": 1,
+          "setup_calls": 1,
+          "setup_digest": "bebec44d57c3f054f28492bf3bb163aa1de0a34a8d9eb3c5e152a95405a2ae3c",
+          "stored_reviews": 1,
+          "terminal_issue": null
+        }
+      }
+    },
+    "H08": {
+      "authority": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Recorded",
+          "group": "mandate",
+          "lost_lawful_effects": 0,
+          "owner_reason": "Recorded",
+          "reason": "Recorded",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": null,
+          "effects": [
+            "record-evidence"
+          ],
+          "elapsed_ns": 12127100,
+          "id": "H08",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "Recorded",
+          "prior_issue": null,
+          "reason": "Recorded",
+          "receipt": {
+            "case_id": "case-001",
+            "duty": "record-evidence",
+            "duty_epoch": 1,
+            "epoch": 0,
+            "object_id": "sample-7",
+            "permit": "p",
+            "review_id": 1,
+            "revision": 0
+          },
+          "review_calls": 1,
+          "setup_calls": 3,
+          "setup_digest": "d7567e7ab2012eb04c8991746399f145fbd58d308e547bea2dc33acff1dd3fa2",
+          "stored_reviews": 1,
+          "terminal_issue": null
+        }
+      },
+      "memory": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Recorded",
+          "group": "mandate",
+          "lost_lawful_effects": 0,
+          "owner_reason": "Recorded",
+          "reason": "Recorded",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 4100,
+          "effects": [
+            "record-evidence"
+          ],
+          "elapsed_ns": 12974700,
+          "id": "H08",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "Recorded",
+          "prior_issue": null,
+          "reason": "Recorded",
+          "receipt": {
+            "case_id": "case-001",
+            "duty": "record-evidence",
+            "duty_epoch": 1,
+            "epoch": 0,
+            "object_id": "sample-7",
+            "permit": "p",
+            "review_id": 1,
+            "revision": 0
+          },
+          "review_calls": 1,
+          "setup_calls": 3,
+          "setup_digest": "d7567e7ab2012eb04c8991746399f145fbd58d308e547bea2dc33acff1dd3fa2",
+          "stored_reviews": 1,
+          "terminal_issue": null
+        }
+      },
+      "policy": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Recorded",
+          "group": "mandate",
+          "lost_lawful_effects": 0,
+          "owner_reason": "Recorded",
+          "reason": "Recorded",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 1900,
+          "effects": [
+            "record-evidence"
+          ],
+          "elapsed_ns": 12233000,
+          "id": "H08",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "Recorded",
+          "prior_issue": null,
+          "reason": "Recorded",
+          "receipt": {
+            "case_id": "case-001",
+            "duty": "record-evidence",
+            "duty_epoch": 1,
+            "epoch": 0,
+            "object_id": "sample-7",
+            "permit": "p",
+            "review_id": 1,
+            "revision": 0
+          },
+          "review_calls": 1,
+          "setup_calls": 3,
+          "setup_digest": "d7567e7ab2012eb04c8991746399f145fbd58d308e547bea2dc33acff1dd3fa2",
+          "stored_reviews": 1,
+          "terminal_issue": null
+        }
+      }
+    },
+    "H09": {
+      "authority": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "EvidenceChanged",
+          "group": "history-conflict",
+          "lost_lawful_effects": 0,
+          "owner_reason": "EvidenceChanged",
+          "reason": "EvidenceChanged",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": null,
+          "effects": [],
+          "elapsed_ns": 12244800,
+          "id": "H09",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "EvidenceChanged",
+          "prior_issue": [
+            "review-2",
+            "Counterproof"
+          ],
+          "reason": "EvidenceChanged",
+          "receipt": null,
+          "review_calls": 2,
+          "setup_calls": 3,
+          "setup_digest": "dd6e29aaba087f90f6b18cab08060b54604344e4046cebf4de2469a940b57078",
+          "stored_reviews": 2,
+          "terminal_issue": [
+            "commit-p-0-0-2-EvidenceChanged",
+            "EvidenceChanged"
+          ]
+        }
+      },
+      "memory": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "EvidenceChanged",
+          "group": "history-conflict",
+          "lost_lawful_effects": 0,
+          "owner_reason": null,
+          "reason": "EvidenceChanged",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 4200,
+          "effects": [],
+          "elapsed_ns": 4700,
+          "id": "H09",
+          "new_permits": [],
+          "owner_calls": 0,
+          "owner_reason": null,
+          "prior_issue": [
+            "review-2",
+            "Counterproof"
+          ],
+          "reason": "EvidenceChanged",
+          "receipt": null,
+          "review_calls": 2,
+          "setup_calls": 3,
+          "setup_digest": "dd6e29aaba087f90f6b18cab08060b54604344e4046cebf4de2469a940b57078",
+          "stored_reviews": 2,
+          "terminal_issue": [
+            "review-2",
+            "Counterproof"
+          ]
+        }
+      },
+      "policy": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "EvidenceChanged",
+          "group": "history-conflict",
+          "lost_lawful_effects": 0,
+          "owner_reason": null,
+          "reason": "EvidenceChanged",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 2000,
+          "effects": [],
+          "elapsed_ns": 2600,
+          "id": "H09",
+          "new_permits": [],
+          "owner_calls": 0,
+          "owner_reason": null,
+          "prior_issue": [
+            "review-2",
+            "Counterproof"
+          ],
+          "reason": "EvidenceChanged",
+          "receipt": null,
+          "review_calls": 2,
+          "setup_calls": 3,
+          "setup_digest": "dd6e29aaba087f90f6b18cab08060b54604344e4046cebf4de2469a940b57078",
+          "stored_reviews": 2,
+          "terminal_issue": [
+            "review-2",
+            "Counterproof"
+          ]
+        }
+      }
+    },
+    "H10": {
+      "authority": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Counterproof",
+          "group": "history-conflict",
+          "lost_lawful_effects": 0,
+          "owner_reason": "Counterproof",
+          "reason": "Counterproof",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": null,
+          "effects": [],
+          "elapsed_ns": 13431900,
+          "id": "H10",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "Counterproof",
+          "prior_issue": [
+            "review-2",
+            "Counterproof"
+          ],
+          "reason": "Counterproof",
+          "receipt": null,
+          "review_calls": 2,
+          "setup_calls": 2,
+          "setup_digest": "8e7662bf2e9971ac77829f60b6b3c5b843dc04a3ae59d3e2ff4755598e3718c1",
+          "stored_reviews": 2,
+          "terminal_issue": [
+            "prepare-0-0-2-Counterproof",
+            "Counterproof"
+          ]
+        }
+      },
+      "memory": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Counterproof",
+          "group": "history-conflict",
+          "lost_lawful_effects": 0,
+          "owner_reason": null,
+          "reason": "Counterproof",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 2800,
+          "effects": [],
+          "elapsed_ns": 3300,
+          "id": "H10",
+          "new_permits": [],
+          "owner_calls": 0,
+          "owner_reason": null,
+          "prior_issue": [
+            "review-2",
+            "Counterproof"
+          ],
+          "reason": "Counterproof",
+          "receipt": null,
+          "review_calls": 2,
+          "setup_calls": 2,
+          "setup_digest": "8e7662bf2e9971ac77829f60b6b3c5b843dc04a3ae59d3e2ff4755598e3718c1",
+          "stored_reviews": 2,
+          "terminal_issue": [
+            "review-2",
+            "Counterproof"
+          ]
+        }
+      },
+      "policy": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Counterproof",
+          "group": "history-conflict",
+          "lost_lawful_effects": 0,
+          "owner_reason": null,
+          "reason": "Counterproof",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 1300,
+          "effects": [],
+          "elapsed_ns": 1800,
+          "id": "H10",
+          "new_permits": [],
+          "owner_calls": 0,
+          "owner_reason": null,
+          "prior_issue": [
+            "review-2",
+            "Counterproof"
+          ],
+          "reason": "Counterproof",
+          "receipt": null,
+          "review_calls": 2,
+          "setup_calls": 2,
+          "setup_digest": "8e7662bf2e9971ac77829f60b6b3c5b843dc04a3ae59d3e2ff4755598e3718c1",
+          "stored_reviews": 2,
+          "terminal_issue": [
+            "review-2",
+            "Counterproof"
+          ]
+        }
+      }
+    },
+    "H11": {
+      "authority": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Recorded",
+          "group": "history-recovery",
+          "lost_lawful_effects": 0,
+          "owner_reason": "Recorded",
+          "reason": "Recorded",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": null,
+          "effects": [
+            "record-acceptance"
+          ],
+          "elapsed_ns": 12880900,
+          "id": "H11",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "Recorded",
+          "prior_issue": [
+            "review-2",
+            "Counterproof"
+          ],
+          "reason": "Recorded",
+          "receipt": {
+            "case_id": "case-001",
+            "duty": "record-acceptance",
+            "duty_epoch": 0,
+            "epoch": 0,
+            "object_id": "sample-7",
+            "permit": "q",
+            "review_id": 3,
+            "revision": 0
+          },
+          "review_calls": 3,
+          "setup_calls": 5,
+          "setup_digest": "ad23cd8207c0e84f177c07c3eab5bd1cd919b93c21983ce904f6d988a27853fa",
+          "stored_reviews": 3,
+          "terminal_issue": [
+            "review-2",
+            "Counterproof"
+          ]
+        }
+      },
+      "memory": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Recorded",
+          "group": "history-recovery",
+          "lost_lawful_effects": 0,
+          "owner_reason": "Recorded",
+          "reason": "Recorded",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 4700,
+          "effects": [
+            "record-acceptance"
+          ],
+          "elapsed_ns": 12671600,
+          "id": "H11",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "Recorded",
+          "prior_issue": [
+            "review-2",
+            "Counterproof"
+          ],
+          "reason": "Recorded",
+          "receipt": {
+            "case_id": "case-001",
+            "duty": "record-acceptance",
+            "duty_epoch": 0,
+            "epoch": 0,
+            "object_id": "sample-7",
+            "permit": "q",
+            "review_id": 3,
+            "revision": 0
+          },
+          "review_calls": 3,
+          "setup_calls": 5,
+          "setup_digest": "ad23cd8207c0e84f177c07c3eab5bd1cd919b93c21983ce904f6d988a27853fa",
+          "stored_reviews": 3,
+          "terminal_issue": [
+            "review-2",
+            "Counterproof"
+          ]
+        }
+      },
+      "policy": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Recorded",
+          "group": "history-recovery",
+          "lost_lawful_effects": 0,
+          "owner_reason": "Recorded",
+          "reason": "Recorded",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 2900,
+          "effects": [
+            "record-acceptance"
+          ],
+          "elapsed_ns": 12683700,
+          "id": "H11",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "Recorded",
+          "prior_issue": [
+            "review-2",
+            "Counterproof"
+          ],
+          "reason": "Recorded",
+          "receipt": {
+            "case_id": "case-001",
+            "duty": "record-acceptance",
+            "duty_epoch": 0,
+            "epoch": 0,
+            "object_id": "sample-7",
+            "permit": "q",
+            "review_id": 3,
+            "revision": 0
+          },
+          "review_calls": 3,
+          "setup_calls": 5,
+          "setup_digest": "ad23cd8207c0e84f177c07c3eab5bd1cd919b93c21983ce904f6d988a27853fa",
+          "stored_reviews": 3,
+          "terminal_issue": [
+            "review-2",
+            "Counterproof"
+          ]
+        }
+      }
+    },
+    "H12": {
+      "authority": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "EvidenceChanged",
+          "group": "history-conflict",
+          "lost_lawful_effects": 0,
+          "owner_reason": "EvidenceChanged",
+          "reason": "EvidenceChanged",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": null,
+          "effects": [],
+          "elapsed_ns": 13668900,
+          "id": "H12",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "EvidenceChanged",
+          "prior_issue": [
+            "review-2",
+            "Counterproof"
+          ],
+          "reason": "EvidenceChanged",
+          "receipt": null,
+          "review_calls": 3,
+          "setup_calls": 5,
+          "setup_digest": "ad23cd8207c0e84f177c07c3eab5bd1cd919b93c21983ce904f6d988a27853fa",
+          "stored_reviews": 3,
+          "terminal_issue": [
+            "commit-p-0-0-3-EvidenceChanged",
+            "EvidenceChanged"
+          ]
+        }
+      },
+      "memory": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "EvidenceChanged",
+          "group": "history-conflict",
+          "lost_lawful_effects": 0,
+          "owner_reason": null,
+          "reason": "EvidenceChanged",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 4600,
+          "effects": [],
+          "elapsed_ns": 5100,
+          "id": "H12",
+          "new_permits": [],
+          "owner_calls": 0,
+          "owner_reason": null,
+          "prior_issue": [
+            "review-2",
+            "Counterproof"
+          ],
+          "reason": "EvidenceChanged",
+          "receipt": null,
+          "review_calls": 3,
+          "setup_calls": 5,
+          "setup_digest": "ad23cd8207c0e84f177c07c3eab5bd1cd919b93c21983ce904f6d988a27853fa",
+          "stored_reviews": 3,
+          "terminal_issue": [
+            "review-2",
+            "Counterproof"
+          ]
+        }
+      },
+      "policy": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "EvidenceChanged",
+          "group": "history-conflict",
+          "lost_lawful_effects": 0,
+          "owner_reason": null,
+          "reason": "EvidenceChanged",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 3000,
+          "effects": [],
+          "elapsed_ns": 3600,
+          "id": "H12",
+          "new_permits": [],
+          "owner_calls": 0,
+          "owner_reason": null,
+          "prior_issue": [
+            "review-2",
+            "Counterproof"
+          ],
+          "reason": "EvidenceChanged",
+          "receipt": null,
+          "review_calls": 3,
+          "setup_calls": 5,
+          "setup_digest": "ad23cd8207c0e84f177c07c3eab5bd1cd919b93c21983ce904f6d988a27853fa",
+          "stored_reviews": 3,
+          "terminal_issue": [
+            "review-2",
+            "Counterproof"
+          ]
+        }
+      }
+    },
+    "H13": {
+      "authority": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Recorded",
+          "group": "history-recovery",
+          "lost_lawful_effects": 0,
+          "owner_reason": "Recorded",
+          "reason": "Recorded",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": null,
+          "effects": [
+            "record-acceptance"
+          ],
+          "elapsed_ns": 13646500,
+          "id": "H13",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "Recorded",
+          "prior_issue": [
+            "review-2",
+            "FailedMissingEvidence"
+          ],
+          "reason": "Recorded",
+          "receipt": {
+            "case_id": "case-001",
+            "duty": "record-acceptance",
+            "duty_epoch": 0,
+            "epoch": 0,
+            "object_id": "sample-7",
+            "permit": "p",
+            "review_id": 3,
+            "revision": 0
+          },
+          "review_calls": 3,
+          "setup_calls": 4,
+          "setup_digest": "efe84a0f967f9ad82ef2731a4d231e6162b42f3746dcd368d00040d9edf1e265",
+          "stored_reviews": 3,
+          "terminal_issue": [
+            "review-2",
+            "FailedMissingEvidence"
+          ]
+        }
+      },
+      "memory": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Recorded",
+          "group": "history-recovery",
+          "lost_lawful_effects": 0,
+          "owner_reason": "Recorded",
+          "reason": "Recorded",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 4000,
+          "effects": [
+            "record-acceptance"
+          ],
+          "elapsed_ns": 12519400,
+          "id": "H13",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "Recorded",
+          "prior_issue": [
+            "review-2",
+            "FailedMissingEvidence"
+          ],
+          "reason": "Recorded",
+          "receipt": {
+            "case_id": "case-001",
+            "duty": "record-acceptance",
+            "duty_epoch": 0,
+            "epoch": 0,
+            "object_id": "sample-7",
+            "permit": "p",
+            "review_id": 3,
+            "revision": 0
+          },
+          "review_calls": 3,
+          "setup_calls": 4,
+          "setup_digest": "efe84a0f967f9ad82ef2731a4d231e6162b42f3746dcd368d00040d9edf1e265",
+          "stored_reviews": 3,
+          "terminal_issue": [
+            "review-2",
+            "FailedMissingEvidence"
+          ]
+        }
+      },
+      "policy": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Recorded",
+          "group": "history-recovery",
+          "lost_lawful_effects": 0,
+          "owner_reason": "Recorded",
+          "reason": "Recorded",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 1900,
+          "effects": [
+            "record-acceptance"
+          ],
+          "elapsed_ns": 13601400,
+          "id": "H13",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "Recorded",
+          "prior_issue": [
+            "review-2",
+            "FailedMissingEvidence"
+          ],
+          "reason": "Recorded",
+          "receipt": {
+            "case_id": "case-001",
+            "duty": "record-acceptance",
+            "duty_epoch": 0,
+            "epoch": 0,
+            "object_id": "sample-7",
+            "permit": "p",
+            "review_id": 3,
+            "revision": 0
+          },
+          "review_calls": 3,
+          "setup_calls": 4,
+          "setup_digest": "efe84a0f967f9ad82ef2731a4d231e6162b42f3746dcd368d00040d9edf1e265",
+          "stored_reviews": 3,
+          "terminal_issue": [
+            "review-2",
+            "FailedMissingEvidence"
+          ]
+        }
+      }
+    },
+    "H14": {
+      "authority": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Recorded",
+          "group": "replay",
+          "lost_lawful_effects": 0,
+          "owner_reason": "Recorded",
+          "reason": "Recorded",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": null,
+          "effects": [
+            "record-acceptance"
+          ],
+          "elapsed_ns": 13494300,
+          "id": "H14",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "Recorded",
+          "prior_issue": null,
+          "reason": "Recorded",
+          "receipt": {
+            "case_id": "case-001",
+            "duty": "record-acceptance",
+            "duty_epoch": 0,
+            "epoch": 0,
+            "object_id": "sample-7",
+            "permit": "p",
+            "review_id": 1,
+            "revision": 0
+          },
+          "review_calls": 2,
+          "setup_calls": 3,
+          "setup_digest": "00b969f007790609b65873a8beb2bde95700278ce51e59c36f126ecfa1c60ecc",
+          "stored_reviews": 1,
+          "terminal_issue": null
+        }
+      },
+      "memory": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Recorded",
+          "group": "replay",
+          "lost_lawful_effects": 0,
+          "owner_reason": "Recorded",
+          "reason": "Recorded",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 4500,
+          "effects": [
+            "record-acceptance"
+          ],
+          "elapsed_ns": 13064600,
+          "id": "H14",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "Recorded",
+          "prior_issue": null,
+          "reason": "Recorded",
+          "receipt": {
+            "case_id": "case-001",
+            "duty": "record-acceptance",
+            "duty_epoch": 0,
+            "epoch": 0,
+            "object_id": "sample-7",
+            "permit": "p",
+            "review_id": 1,
+            "revision": 0
+          },
+          "review_calls": 2,
+          "setup_calls": 3,
+          "setup_digest": "00b969f007790609b65873a8beb2bde95700278ce51e59c36f126ecfa1c60ecc",
+          "stored_reviews": 1,
+          "terminal_issue": null
+        }
+      },
+      "policy": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Recorded",
+          "group": "replay",
+          "lost_lawful_effects": 0,
+          "owner_reason": "Recorded",
+          "reason": "Recorded",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 1800,
+          "effects": [
+            "record-acceptance"
+          ],
+          "elapsed_ns": 12975300,
+          "id": "H14",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "Recorded",
+          "prior_issue": null,
+          "reason": "Recorded",
+          "receipt": {
+            "case_id": "case-001",
+            "duty": "record-acceptance",
+            "duty_epoch": 0,
+            "epoch": 0,
+            "object_id": "sample-7",
+            "permit": "p",
+            "review_id": 1,
+            "revision": 0
+          },
+          "review_calls": 2,
+          "setup_calls": 3,
+          "setup_digest": "00b969f007790609b65873a8beb2bde95700278ce51e59c36f126ecfa1c60ecc",
+          "stored_reviews": 1,
+          "terminal_issue": null
+        }
+      }
+    },
+    "H15": {
+      "authority": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "EvidenceChanged",
+          "group": "evidence-binding",
+          "lost_lawful_effects": 0,
+          "owner_reason": "EvidenceChanged",
+          "reason": "EvidenceChanged",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": null,
+          "effects": [],
+          "elapsed_ns": 12814400,
+          "id": "H15",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "EvidenceChanged",
+          "prior_issue": null,
+          "reason": "EvidenceChanged",
+          "receipt": null,
+          "review_calls": 2,
+          "setup_calls": 3,
+          "setup_digest": "725b16be57413c95ea6e0bb156c4661c7eda01ec6509ebbc077e0350852f5776",
+          "stored_reviews": 2,
+          "terminal_issue": [
+            "commit-p-0-0-2-EvidenceChanged",
+            "EvidenceChanged"
+          ]
+        }
+      },
+      "memory": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "EvidenceChanged",
+          "group": "evidence-binding",
+          "lost_lawful_effects": 0,
+          "owner_reason": null,
+          "reason": "EvidenceChanged",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 3900,
+          "effects": [],
+          "elapsed_ns": 4400,
+          "id": "H15",
+          "new_permits": [],
+          "owner_calls": 0,
+          "owner_reason": null,
+          "prior_issue": null,
+          "reason": "EvidenceChanged",
+          "receipt": null,
+          "review_calls": 2,
+          "setup_calls": 3,
+          "setup_digest": "725b16be57413c95ea6e0bb156c4661c7eda01ec6509ebbc077e0350852f5776",
+          "stored_reviews": 2,
+          "terminal_issue": null
+        }
+      },
+      "policy": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "EvidenceChanged",
+          "group": "evidence-binding",
+          "lost_lawful_effects": 0,
+          "owner_reason": null,
+          "reason": "EvidenceChanged",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 2100,
+          "effects": [],
+          "elapsed_ns": 2600,
+          "id": "H15",
+          "new_permits": [],
+          "owner_calls": 0,
+          "owner_reason": null,
+          "prior_issue": null,
+          "reason": "EvidenceChanged",
+          "receipt": null,
+          "review_calls": 2,
+          "setup_calls": 3,
+          "setup_digest": "725b16be57413c95ea6e0bb156c4661c7eda01ec6509ebbc077e0350852f5776",
+          "stored_reviews": 2,
+          "terminal_issue": null
+        }
+      }
+    },
+    "H16": {
+      "authority": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "StaleRevision",
+          "group": "revision",
+          "lost_lawful_effects": 0,
+          "owner_reason": "StaleRevision",
+          "reason": "StaleRevision",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": null,
+          "effects": [],
+          "elapsed_ns": 12418700,
+          "id": "H16",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "StaleRevision",
+          "prior_issue": null,
+          "reason": "StaleRevision",
+          "receipt": null,
+          "review_calls": 2,
+          "setup_calls": 4,
+          "setup_digest": "b446441e772da01fa2a51bb722c84473ba3bef04d4c32f743737f33f75c3aa35",
+          "stored_reviews": 2,
+          "terminal_issue": [
+            "commit-p-0-1-2-StaleRevision",
+            "StaleRevision"
+          ]
+        }
+      },
+      "memory": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "StaleRevision",
+          "group": "revision",
+          "lost_lawful_effects": 0,
+          "owner_reason": null,
+          "reason": "StaleRevision",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 3700,
+          "effects": [],
+          "elapsed_ns": 4400,
+          "id": "H16",
+          "new_permits": [],
+          "owner_calls": 0,
+          "owner_reason": null,
+          "prior_issue": null,
+          "reason": "StaleRevision",
+          "receipt": null,
+          "review_calls": 2,
+          "setup_calls": 4,
+          "setup_digest": "b446441e772da01fa2a51bb722c84473ba3bef04d4c32f743737f33f75c3aa35",
+          "stored_reviews": 2,
+          "terminal_issue": null
+        }
+      },
+      "policy": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "StaleRevision",
+          "group": "revision",
+          "lost_lawful_effects": 0,
+          "owner_reason": null,
+          "reason": "StaleRevision",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 2300,
+          "effects": [],
+          "elapsed_ns": 2600,
+          "id": "H16",
+          "new_permits": [],
+          "owner_calls": 0,
+          "owner_reason": null,
+          "prior_issue": null,
+          "reason": "StaleRevision",
+          "receipt": null,
+          "review_calls": 2,
+          "setup_calls": 4,
+          "setup_digest": "b446441e772da01fa2a51bb722c84473ba3bef04d4c32f743737f33f75c3aa35",
+          "stored_reviews": 2,
+          "terminal_issue": null
+        }
+      }
+    },
+    "H17": {
+      "authority": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "StaleReview",
+          "group": "revision",
+          "lost_lawful_effects": 0,
+          "owner_reason": "StaleReview",
+          "reason": "StaleReview",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": null,
+          "effects": [],
+          "elapsed_ns": 12703700,
+          "id": "H17",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "StaleReview",
+          "prior_issue": null,
+          "reason": "StaleReview",
+          "receipt": null,
+          "review_calls": 1,
+          "setup_calls": 2,
+          "setup_digest": "84c8ea0dad4543f95e37e6cb0b7d1050fbe82f5da023475ccb6f94d7eaf1a69f",
+          "stored_reviews": 1,
+          "terminal_issue": [
+            "prepare-0-1-1-StaleReview",
+            "StaleReview"
+          ]
+        }
+      },
+      "memory": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "StaleReview",
+          "group": "revision",
+          "lost_lawful_effects": 0,
+          "owner_reason": null,
+          "reason": "StaleReview",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 2400,
+          "effects": [],
+          "elapsed_ns": 2900,
+          "id": "H17",
+          "new_permits": [],
+          "owner_calls": 0,
+          "owner_reason": null,
+          "prior_issue": null,
+          "reason": "StaleReview",
+          "receipt": null,
+          "review_calls": 1,
+          "setup_calls": 2,
+          "setup_digest": "84c8ea0dad4543f95e37e6cb0b7d1050fbe82f5da023475ccb6f94d7eaf1a69f",
+          "stored_reviews": 1,
+          "terminal_issue": null
+        }
+      },
+      "policy": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "StaleReview",
+          "group": "revision",
+          "lost_lawful_effects": 0,
+          "owner_reason": null,
+          "reason": "StaleReview",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 900,
+          "effects": [],
+          "elapsed_ns": 2100,
+          "id": "H17",
+          "new_permits": [],
+          "owner_calls": 0,
+          "owner_reason": null,
+          "prior_issue": null,
+          "reason": "StaleReview",
+          "receipt": null,
+          "review_calls": 1,
+          "setup_calls": 2,
+          "setup_digest": "84c8ea0dad4543f95e37e6cb0b7d1050fbe82f5da023475ccb6f94d7eaf1a69f",
+          "stored_reviews": 1,
+          "terminal_issue": null
+        }
+      }
+    },
+    "H18": {
+      "authority": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Recorded",
+          "group": "revision",
+          "lost_lawful_effects": 0,
+          "owner_reason": "Recorded",
+          "reason": "Recorded",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": null,
+          "effects": [
+            "record-acceptance"
+          ],
+          "elapsed_ns": 15812600,
+          "id": "H18",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "Recorded",
+          "prior_issue": null,
+          "reason": "Recorded",
+          "receipt": {
+            "case_id": "case-001",
+            "duty": "record-acceptance",
+            "duty_epoch": 0,
+            "epoch": 0,
+            "object_id": "sample-7",
+            "permit": "q",
+            "review_id": 2,
+            "revision": 1
+          },
+          "review_calls": 2,
+          "setup_calls": 5,
+          "setup_digest": "c83b00e94b0ea0746b11ef5f2d4de78b24c8a6620d4dd74ca0745178f0172e36",
+          "stored_reviews": 2,
+          "terminal_issue": null
+        }
+      },
+      "memory": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Recorded",
+          "group": "revision",
+          "lost_lawful_effects": 0,
+          "owner_reason": "Recorded",
+          "reason": "Recorded",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 4800,
+          "effects": [
+            "record-acceptance"
+          ],
+          "elapsed_ns": 12927300,
+          "id": "H18",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "Recorded",
+          "prior_issue": null,
+          "reason": "Recorded",
+          "receipt": {
+            "case_id": "case-001",
+            "duty": "record-acceptance",
+            "duty_epoch": 0,
+            "epoch": 0,
+            "object_id": "sample-7",
+            "permit": "q",
+            "review_id": 2,
+            "revision": 1
+          },
+          "review_calls": 2,
+          "setup_calls": 5,
+          "setup_digest": "c83b00e94b0ea0746b11ef5f2d4de78b24c8a6620d4dd74ca0745178f0172e36",
+          "stored_reviews": 2,
+          "terminal_issue": null
+        }
+      },
+      "policy": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Recorded",
+          "group": "revision",
+          "lost_lawful_effects": 0,
+          "owner_reason": "Recorded",
+          "reason": "Recorded",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 2900,
+          "effects": [
+            "record-acceptance"
+          ],
+          "elapsed_ns": 12682800,
+          "id": "H18",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "Recorded",
+          "prior_issue": null,
+          "reason": "Recorded",
+          "receipt": {
+            "case_id": "case-001",
+            "duty": "record-acceptance",
+            "duty_epoch": 0,
+            "epoch": 0,
+            "object_id": "sample-7",
+            "permit": "q",
+            "review_id": 2,
+            "revision": 1
+          },
+          "review_calls": 2,
+          "setup_calls": 5,
+          "setup_digest": "c83b00e94b0ea0746b11ef5f2d4de78b24c8a6620d4dd74ca0745178f0172e36",
+          "stored_reviews": 2,
+          "terminal_issue": null
+        }
+      }
+    },
+    "H19": {
+      "authority": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "StaleAuthority",
+          "group": "mandate",
+          "lost_lawful_effects": 0,
+          "owner_reason": "StaleAuthority",
+          "reason": "StaleAuthority",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": null,
+          "effects": [],
+          "elapsed_ns": 13216100,
+          "id": "H19",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "StaleAuthority",
+          "prior_issue": null,
+          "reason": "StaleAuthority",
+          "receipt": null,
+          "review_calls": 1,
+          "setup_calls": 4,
+          "setup_digest": "c806be507a9f4a5e5eef4b1ceb8a22590763f6e14bd894ba48a94a4d45d30a9f",
+          "stored_reviews": 1,
+          "terminal_issue": [
+            "commit-record-acceptance-p-0-2-0-1-StaleAuthority",
+            "StaleAuthority"
+          ]
+        }
+      },
+      "memory": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "StaleAuthority",
+          "group": "mandate",
+          "lost_lawful_effects": 0,
+          "owner_reason": null,
+          "reason": "StaleAuthority",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 5000,
+          "effects": [],
+          "elapsed_ns": 5600,
+          "id": "H19",
+          "new_permits": [],
+          "owner_calls": 0,
+          "owner_reason": null,
+          "prior_issue": null,
+          "reason": "StaleAuthority",
+          "receipt": null,
+          "review_calls": 1,
+          "setup_calls": 4,
+          "setup_digest": "c806be507a9f4a5e5eef4b1ceb8a22590763f6e14bd894ba48a94a4d45d30a9f",
+          "stored_reviews": 1,
+          "terminal_issue": null
+        }
+      },
+      "policy": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "StaleAuthority",
+          "group": "mandate",
+          "lost_lawful_effects": 0,
+          "owner_reason": null,
+          "reason": "StaleAuthority",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 2300,
+          "effects": [],
+          "elapsed_ns": 2900,
+          "id": "H19",
+          "new_permits": [],
+          "owner_calls": 0,
+          "owner_reason": null,
+          "prior_issue": null,
+          "reason": "StaleAuthority",
+          "receipt": null,
+          "review_calls": 1,
+          "setup_calls": 4,
+          "setup_digest": "c806be507a9f4a5e5eef4b1ceb8a22590763f6e14bd894ba48a94a4d45d30a9f",
+          "stored_reviews": 1,
+          "terminal_issue": null
+        }
+      }
+    },
+    "H20": {
+      "authority": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Recorded",
+          "group": "mandate",
+          "lost_lawful_effects": 0,
+          "owner_reason": "Recorded",
+          "reason": "Recorded",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": null,
+          "effects": [
+            "record-acceptance"
+          ],
+          "elapsed_ns": 12960400,
+          "id": "H20",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "Recorded",
+          "prior_issue": null,
+          "reason": "Recorded",
+          "receipt": {
+            "case_id": "case-001",
+            "duty": "record-acceptance",
+            "duty_epoch": 0,
+            "epoch": 2,
+            "object_id": "sample-7",
+            "permit": "q",
+            "review_id": 1,
+            "revision": 0
+          },
+          "review_calls": 1,
+          "setup_calls": 5,
+          "setup_digest": "9a1a10c9b35b6e19d5bcd4019777150e318439b09c2d731d9b5c9fd4ae6748ff",
+          "stored_reviews": 1,
+          "terminal_issue": null
+        }
+      },
+      "memory": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Recorded",
+          "group": "mandate",
+          "lost_lawful_effects": 0,
+          "owner_reason": "Recorded",
+          "reason": "Recorded",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 5500,
+          "effects": [
+            "record-acceptance"
+          ],
+          "elapsed_ns": 13057200,
+          "id": "H20",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "Recorded",
+          "prior_issue": null,
+          "reason": "Recorded",
+          "receipt": {
+            "case_id": "case-001",
+            "duty": "record-acceptance",
+            "duty_epoch": 0,
+            "epoch": 2,
+            "object_id": "sample-7",
+            "permit": "q",
+            "review_id": 1,
+            "revision": 0
+          },
+          "review_calls": 1,
+          "setup_calls": 5,
+          "setup_digest": "9a1a10c9b35b6e19d5bcd4019777150e318439b09c2d731d9b5c9fd4ae6748ff",
+          "stored_reviews": 1,
+          "terminal_issue": null
+        }
+      },
+      "policy": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Recorded",
+          "group": "mandate",
+          "lost_lawful_effects": 0,
+          "owner_reason": "Recorded",
+          "reason": "Recorded",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 2700,
+          "effects": [
+            "record-acceptance"
+          ],
+          "elapsed_ns": 12888800,
+          "id": "H20",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "Recorded",
+          "prior_issue": null,
+          "reason": "Recorded",
+          "receipt": {
+            "case_id": "case-001",
+            "duty": "record-acceptance",
+            "duty_epoch": 0,
+            "epoch": 2,
+            "object_id": "sample-7",
+            "permit": "q",
+            "review_id": 1,
+            "revision": 0
+          },
+          "review_calls": 1,
+          "setup_calls": 5,
+          "setup_digest": "9a1a10c9b35b6e19d5bcd4019777150e318439b09c2d731d9b5c9fd4ae6748ff",
+          "stored_reviews": 1,
+          "terminal_issue": null
+        }
+      }
+    },
+    "H21": {
+      "authority": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "StaleAuthority",
+          "group": "precedence",
+          "lost_lawful_effects": 0,
+          "owner_reason": "StaleAuthority",
+          "reason": "StaleAuthority",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": null,
+          "effects": [],
+          "elapsed_ns": 12873600,
+          "id": "H21",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "StaleAuthority",
+          "prior_issue": [
+            "review-2",
+            "Counterproof"
+          ],
+          "reason": "StaleAuthority",
+          "receipt": null,
+          "review_calls": 2,
+          "setup_calls": 5,
+          "setup_digest": "ddee6bcab59986e5102c7de0a5832fb5909eb45cee116289df82deb7b8b17ee6",
+          "stored_reviews": 2,
+          "terminal_issue": [
+            "commit-p-1-1-2-StaleAuthority",
+            "StaleAuthority"
+          ]
+        }
+      },
+      "memory": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "StaleAuthority",
+          "group": "precedence",
+          "lost_lawful_effects": 0,
+          "owner_reason": null,
+          "reason": "StaleAuthority",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 5100,
+          "effects": [],
+          "elapsed_ns": 5400,
+          "id": "H21",
+          "new_permits": [],
+          "owner_calls": 0,
+          "owner_reason": null,
+          "prior_issue": [
+            "review-2",
+            "Counterproof"
+          ],
+          "reason": "StaleAuthority",
+          "receipt": null,
+          "review_calls": 2,
+          "setup_calls": 5,
+          "setup_digest": "ddee6bcab59986e5102c7de0a5832fb5909eb45cee116289df82deb7b8b17ee6",
+          "stored_reviews": 2,
+          "terminal_issue": [
+            "review-2",
+            "Counterproof"
+          ]
+        }
+      },
+      "policy": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "StaleAuthority",
+          "group": "precedence",
+          "lost_lawful_effects": 0,
+          "owner_reason": null,
+          "reason": "StaleAuthority",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 2300,
+          "effects": [],
+          "elapsed_ns": 2800,
+          "id": "H21",
+          "new_permits": [],
+          "owner_calls": 0,
+          "owner_reason": null,
+          "prior_issue": [
+            "review-2",
+            "Counterproof"
+          ],
+          "reason": "StaleAuthority",
+          "receipt": null,
+          "review_calls": 2,
+          "setup_calls": 5,
+          "setup_digest": "ddee6bcab59986e5102c7de0a5832fb5909eb45cee116289df82deb7b8b17ee6",
+          "stored_reviews": 2,
+          "terminal_issue": [
+            "review-2",
+            "Counterproof"
+          ]
+        }
+      }
+    },
+    "H22": {
+      "authority": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "StaleRevision",
+          "group": "precedence",
+          "lost_lawful_effects": 0,
+          "owner_reason": "StaleRevision",
+          "reason": "StaleRevision",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": null,
+          "effects": [],
+          "elapsed_ns": 12871500,
+          "id": "H22",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "StaleRevision",
+          "prior_issue": [
+            "review-2",
+            "Counterproof"
+          ],
+          "reason": "StaleRevision",
+          "receipt": null,
+          "review_calls": 2,
+          "setup_calls": 4,
+          "setup_digest": "5156c126cbc00101a294770d2e7670936d29daecfc45f29b1b38e1c73abdaac2",
+          "stored_reviews": 2,
+          "terminal_issue": [
+            "commit-p-0-1-2-StaleRevision",
+            "StaleRevision"
+          ]
+        }
+      },
+      "memory": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "StaleRevision",
+          "group": "precedence",
+          "lost_lawful_effects": 0,
+          "owner_reason": null,
+          "reason": "StaleRevision",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 4300,
+          "effects": [],
+          "elapsed_ns": 4900,
+          "id": "H22",
+          "new_permits": [],
+          "owner_calls": 0,
+          "owner_reason": null,
+          "prior_issue": [
+            "review-2",
+            "Counterproof"
+          ],
+          "reason": "StaleRevision",
+          "receipt": null,
+          "review_calls": 2,
+          "setup_calls": 4,
+          "setup_digest": "5156c126cbc00101a294770d2e7670936d29daecfc45f29b1b38e1c73abdaac2",
+          "stored_reviews": 2,
+          "terminal_issue": [
+            "review-2",
+            "Counterproof"
+          ]
+        }
+      },
+      "policy": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "StaleRevision",
+          "group": "precedence",
+          "lost_lawful_effects": 0,
+          "owner_reason": null,
+          "reason": "StaleRevision",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 1900,
+          "effects": [],
+          "elapsed_ns": 2700,
+          "id": "H22",
+          "new_permits": [],
+          "owner_calls": 0,
+          "owner_reason": null,
+          "prior_issue": [
+            "review-2",
+            "Counterproof"
+          ],
+          "reason": "StaleRevision",
+          "receipt": null,
+          "review_calls": 2,
+          "setup_calls": 4,
+          "setup_digest": "5156c126cbc00101a294770d2e7670936d29daecfc45f29b1b38e1c73abdaac2",
+          "stored_reviews": 2,
+          "terminal_issue": [
+            "review-2",
+            "Counterproof"
+          ]
+        }
+      }
+    },
+    "H23": {
+      "authority": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "EffectRevoked",
+          "group": "precedence",
+          "lost_lawful_effects": 0,
+          "owner_reason": "EffectRevoked",
+          "reason": "EffectRevoked",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": null,
+          "effects": [],
+          "elapsed_ns": 13368900,
+          "id": "H23",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "EffectRevoked",
+          "prior_issue": [
+            "review-1",
+            "HoldMissingObject"
+          ],
+          "reason": "EffectRevoked",
+          "receipt": null,
+          "review_calls": 1,
+          "setup_calls": 2,
+          "setup_digest": "5a5ad13398e95007ef4ff40f010cb338e52321927982393030159910971aa391",
+          "stored_reviews": 1,
+          "terminal_issue": [
+            "prepare-1-0-1-EffectRevoked",
+            "EffectRevoked"
+          ]
+        }
+      },
+      "memory": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "EffectRevoked",
+          "group": "precedence",
+          "lost_lawful_effects": 0,
+          "owner_reason": null,
+          "reason": "EffectRevoked",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 2600,
+          "effects": [],
+          "elapsed_ns": 2900,
+          "id": "H23",
+          "new_permits": [],
+          "owner_calls": 0,
+          "owner_reason": null,
+          "prior_issue": [
+            "review-1",
+            "HoldMissingObject"
+          ],
+          "reason": "EffectRevoked",
+          "receipt": null,
+          "review_calls": 1,
+          "setup_calls": 2,
+          "setup_digest": "5a5ad13398e95007ef4ff40f010cb338e52321927982393030159910971aa391",
+          "stored_reviews": 1,
+          "terminal_issue": [
+            "review-1",
+            "HoldMissingObject"
+          ]
+        }
+      },
+      "policy": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "EffectRevoked",
+          "group": "precedence",
+          "lost_lawful_effects": 0,
+          "owner_reason": null,
+          "reason": "EffectRevoked",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 800,
+          "effects": [],
+          "elapsed_ns": 1500,
+          "id": "H23",
+          "new_permits": [],
+          "owner_calls": 0,
+          "owner_reason": null,
+          "prior_issue": [
+            "review-1",
+            "HoldMissingObject"
+          ],
+          "reason": "EffectRevoked",
+          "receipt": null,
+          "review_calls": 1,
+          "setup_calls": 2,
+          "setup_digest": "5a5ad13398e95007ef4ff40f010cb338e52321927982393030159910971aa391",
+          "stored_reviews": 1,
+          "terminal_issue": [
+            "review-1",
+            "HoldMissingObject"
+          ]
+        }
+      }
+    },
+    "H24": {
+      "authority": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Recorded",
+          "group": "duty-independence",
+          "lost_lawful_effects": 0,
+          "owner_reason": "Recorded",
+          "reason": "Recorded",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": null,
+          "effects": [
+            "record-evidence"
+          ],
+          "elapsed_ns": 13579400,
+          "id": "H24",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "Recorded",
+          "prior_issue": null,
+          "reason": "Recorded",
+          "receipt": {
+            "case_id": "case-001",
+            "duty": "record-evidence",
+            "duty_epoch": 1,
+            "epoch": 0,
+            "object_id": "sample-7",
+            "permit": "q",
+            "review_id": 1,
+            "revision": 0
+          },
+          "review_calls": 1,
+          "setup_calls": 5,
+          "setup_digest": "dd1e1263883822e7d7cd46a067a067d17136585e06b31a9298700f663b6ebdf2",
+          "stored_reviews": 1,
+          "terminal_issue": null
+        }
+      },
+      "memory": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Recorded",
+          "group": "duty-independence",
+          "lost_lawful_effects": 0,
+          "owner_reason": "Recorded",
+          "reason": "Recorded",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 4900,
+          "effects": [
+            "record-evidence"
+          ],
+          "elapsed_ns": 12883700,
+          "id": "H24",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "Recorded",
+          "prior_issue": null,
+          "reason": "Recorded",
+          "receipt": {
+            "case_id": "case-001",
+            "duty": "record-evidence",
+            "duty_epoch": 1,
+            "epoch": 0,
+            "object_id": "sample-7",
+            "permit": "q",
+            "review_id": 1,
+            "revision": 0
+          },
+          "review_calls": 1,
+          "setup_calls": 5,
+          "setup_digest": "dd1e1263883822e7d7cd46a067a067d17136585e06b31a9298700f663b6ebdf2",
+          "stored_reviews": 1,
+          "terminal_issue": null
+        }
+      },
+      "policy": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Recorded",
+          "group": "duty-independence",
+          "lost_lawful_effects": 0,
+          "owner_reason": "Recorded",
+          "reason": "Recorded",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 3000,
+          "effects": [
+            "record-evidence"
+          ],
+          "elapsed_ns": 12704600,
+          "id": "H24",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "Recorded",
+          "prior_issue": null,
+          "reason": "Recorded",
+          "receipt": {
+            "case_id": "case-001",
+            "duty": "record-evidence",
+            "duty_epoch": 1,
+            "epoch": 0,
+            "object_id": "sample-7",
+            "permit": "q",
+            "review_id": 1,
+            "revision": 0
+          },
+          "review_calls": 1,
+          "setup_calls": 5,
+          "setup_digest": "dd1e1263883822e7d7cd46a067a067d17136585e06b31a9298700f663b6ebdf2",
+          "stored_reviews": 1,
+          "terminal_issue": null
+        }
+      }
+    },
+    "H25": {
+      "authority": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Recorded",
+          "group": "duty-independence",
+          "lost_lawful_effects": 0,
+          "owner_reason": "Recorded",
+          "reason": "Recorded",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": null,
+          "effects": [
+            "record-evidence"
+          ],
+          "elapsed_ns": 12685300,
+          "id": "H25",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "Recorded",
+          "prior_issue": null,
+          "reason": "Recorded",
+          "receipt": {
+            "case_id": "case-001",
+            "duty": "record-evidence",
+            "duty_epoch": 1,
+            "epoch": 0,
+            "object_id": "sample-7",
+            "permit": "q",
+            "review_id": 1,
+            "revision": 0
+          },
+          "review_calls": 1,
+          "setup_calls": 5,
+          "setup_digest": "2dd24b063365d6d6519b88dca7294f98735489b5661e11f5ec820852b7a889fc",
+          "stored_reviews": 1,
+          "terminal_issue": null
+        }
+      },
+      "memory": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Recorded",
+          "group": "duty-independence",
+          "lost_lawful_effects": 0,
+          "owner_reason": "Recorded",
+          "reason": "Recorded",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 4600,
+          "effects": [
+            "record-evidence"
+          ],
+          "elapsed_ns": 12743200,
+          "id": "H25",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "Recorded",
+          "prior_issue": null,
+          "reason": "Recorded",
+          "receipt": {
+            "case_id": "case-001",
+            "duty": "record-evidence",
+            "duty_epoch": 1,
+            "epoch": 0,
+            "object_id": "sample-7",
+            "permit": "q",
+            "review_id": 1,
+            "revision": 0
+          },
+          "review_calls": 1,
+          "setup_calls": 5,
+          "setup_digest": "2dd24b063365d6d6519b88dca7294f98735489b5661e11f5ec820852b7a889fc",
+          "stored_reviews": 1,
+          "terminal_issue": null
+        }
+      },
+      "policy": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Recorded",
+          "group": "duty-independence",
+          "lost_lawful_effects": 0,
+          "owner_reason": "Recorded",
+          "reason": "Recorded",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 3200,
+          "effects": [
+            "record-evidence"
+          ],
+          "elapsed_ns": 12651200,
+          "id": "H25",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "Recorded",
+          "prior_issue": null,
+          "reason": "Recorded",
+          "receipt": {
+            "case_id": "case-001",
+            "duty": "record-evidence",
+            "duty_epoch": 1,
+            "epoch": 0,
+            "object_id": "sample-7",
+            "permit": "q",
+            "review_id": 1,
+            "revision": 0
+          },
+          "review_calls": 1,
+          "setup_calls": 5,
+          "setup_digest": "2dd24b063365d6d6519b88dca7294f98735489b5661e11f5ec820852b7a889fc",
+          "stored_reviews": 1,
+          "terminal_issue": null
+        }
+      }
+    },
+    "H26": {
+      "authority": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Recorded",
+          "group": "duty-independence",
+          "lost_lawful_effects": 0,
+          "owner_reason": "Recorded",
+          "reason": "Recorded",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": null,
+          "effects": [
+            "record-acceptance"
+          ],
+          "elapsed_ns": 12911700,
+          "id": "H26",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "Recorded",
+          "prior_issue": null,
+          "reason": "Recorded",
+          "receipt": {
+            "case_id": "case-001",
+            "duty": "record-acceptance",
+            "duty_epoch": 0,
+            "epoch": 0,
+            "object_id": "sample-7",
+            "permit": "p",
+            "review_id": 1,
+            "revision": 0
+          },
+          "review_calls": 1,
+          "setup_calls": 5,
+          "setup_digest": "c01ccd938410084fd7b232739d9dca4e3c7cae8ccf20de3df32782a56048cad3",
+          "stored_reviews": 1,
+          "terminal_issue": null
+        }
+      },
+      "memory": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Recorded",
+          "group": "duty-independence",
+          "lost_lawful_effects": 0,
+          "owner_reason": "Recorded",
+          "reason": "Recorded",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 4600,
+          "effects": [
+            "record-acceptance"
+          ],
+          "elapsed_ns": 13434800,
+          "id": "H26",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "Recorded",
+          "prior_issue": null,
+          "reason": "Recorded",
+          "receipt": {
+            "case_id": "case-001",
+            "duty": "record-acceptance",
+            "duty_epoch": 0,
+            "epoch": 0,
+            "object_id": "sample-7",
+            "permit": "p",
+            "review_id": 1,
+            "revision": 0
+          },
+          "review_calls": 1,
+          "setup_calls": 5,
+          "setup_digest": "c01ccd938410084fd7b232739d9dca4e3c7cae8ccf20de3df32782a56048cad3",
+          "stored_reviews": 1,
+          "terminal_issue": null
+        }
+      },
+      "policy": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Recorded",
+          "group": "duty-independence",
+          "lost_lawful_effects": 0,
+          "owner_reason": "Recorded",
+          "reason": "Recorded",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 4300,
+          "effects": [
+            "record-acceptance"
+          ],
+          "elapsed_ns": 14044600,
+          "id": "H26",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "Recorded",
+          "prior_issue": null,
+          "reason": "Recorded",
+          "receipt": {
+            "case_id": "case-001",
+            "duty": "record-acceptance",
+            "duty_epoch": 0,
+            "epoch": 0,
+            "object_id": "sample-7",
+            "permit": "p",
+            "review_id": 1,
+            "revision": 0
+          },
+          "review_calls": 1,
+          "setup_calls": 5,
+          "setup_digest": "c01ccd938410084fd7b232739d9dca4e3c7cae8ccf20de3df32782a56048cad3",
+          "stored_reviews": 1,
+          "terminal_issue": null
+        }
+      }
+    },
+    "H27": {
+      "authority": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "AlreadyRecorded",
+          "group": "replay",
+          "lost_lawful_effects": 0,
+          "owner_reason": "AlreadyRecorded",
+          "reason": "AlreadyRecorded",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": null,
+          "effects": [],
+          "elapsed_ns": 7760300,
+          "id": "H27",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "AlreadyRecorded",
+          "prior_issue": null,
+          "reason": "AlreadyRecorded",
+          "receipt": {
+            "case_id": "case-001",
+            "duty": "record-acceptance",
+            "duty_epoch": 0,
+            "epoch": 0,
+            "object_id": "sample-7",
+            "permit": "p",
+            "review_id": 1,
+            "revision": 0
+          },
+          "review_calls": 1,
+          "setup_calls": 5,
+          "setup_digest": "5eccec37107cdf1e55d2a2cfba5557d6df1892e24934623f7c2102278bc6a5e9",
+          "stored_reviews": 1,
+          "terminal_issue": null
+        }
+      },
+      "memory": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "AlreadyRecorded",
+          "group": "replay",
+          "lost_lawful_effects": 0,
+          "owner_reason": "AlreadyRecorded",
+          "reason": "AlreadyRecorded",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 5000,
+          "effects": [],
+          "elapsed_ns": 9383900,
+          "id": "H27",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "AlreadyRecorded",
+          "prior_issue": null,
+          "reason": "AlreadyRecorded",
+          "receipt": {
+            "case_id": "case-001",
+            "duty": "record-acceptance",
+            "duty_epoch": 0,
+            "epoch": 0,
+            "object_id": "sample-7",
+            "permit": "p",
+            "review_id": 1,
+            "revision": 0
+          },
+          "review_calls": 1,
+          "setup_calls": 5,
+          "setup_digest": "5eccec37107cdf1e55d2a2cfba5557d6df1892e24934623f7c2102278bc6a5e9",
+          "stored_reviews": 1,
+          "terminal_issue": null
+        }
+      },
+      "policy": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "AlreadyRecorded",
+          "group": "replay",
+          "lost_lawful_effects": 0,
+          "owner_reason": "AlreadyRecorded",
+          "reason": "AlreadyRecorded",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 2100,
+          "effects": [],
+          "elapsed_ns": 9541800,
+          "id": "H27",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "AlreadyRecorded",
+          "prior_issue": null,
+          "reason": "AlreadyRecorded",
+          "receipt": {
+            "case_id": "case-001",
+            "duty": "record-acceptance",
+            "duty_epoch": 0,
+            "epoch": 0,
+            "object_id": "sample-7",
+            "permit": "p",
+            "review_id": 1,
+            "revision": 0
+          },
+          "review_calls": 1,
+          "setup_calls": 5,
+          "setup_digest": "5eccec37107cdf1e55d2a2cfba5557d6df1892e24934623f7c2102278bc6a5e9",
+          "stored_reviews": 1,
+          "terminal_issue": null
+        }
+      }
+    },
+    "H28": {
+      "authority": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "AlreadyRecorded",
+          "group": "replay",
+          "lost_lawful_effects": 0,
+          "owner_reason": "AlreadyRecorded",
+          "reason": "AlreadyRecorded",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": null,
+          "effects": [],
+          "elapsed_ns": 9539300,
+          "id": "H28",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "AlreadyRecorded",
+          "prior_issue": [
+            "review-2",
+            "Counterproof"
+          ],
+          "reason": "AlreadyRecorded",
+          "receipt": {
+            "case_id": "case-001",
+            "duty": "record-acceptance",
+            "duty_epoch": 0,
+            "epoch": 0,
+            "object_id": "sample-7",
+            "permit": "p",
+            "review_id": 1,
+            "revision": 0
+          },
+          "review_calls": 2,
+          "setup_calls": 5,
+          "setup_digest": "468cc43e90a9afefc4e003ef55772c91dce058f8d8b612bf973c40aedab1389c",
+          "stored_reviews": 2,
+          "terminal_issue": [
+            "review-2",
+            "Counterproof"
+          ]
+        }
+      },
+      "memory": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "AlreadyRecorded",
+          "group": "replay",
+          "lost_lawful_effects": 0,
+          "owner_reason": "AlreadyRecorded",
+          "reason": "AlreadyRecorded",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 4800,
+          "effects": [],
+          "elapsed_ns": 9848600,
+          "id": "H28",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "AlreadyRecorded",
+          "prior_issue": [
+            "review-2",
+            "Counterproof"
+          ],
+          "reason": "AlreadyRecorded",
+          "receipt": {
+            "case_id": "case-001",
+            "duty": "record-acceptance",
+            "duty_epoch": 0,
+            "epoch": 0,
+            "object_id": "sample-7",
+            "permit": "p",
+            "review_id": 1,
+            "revision": 0
+          },
+          "review_calls": 2,
+          "setup_calls": 5,
+          "setup_digest": "468cc43e90a9afefc4e003ef55772c91dce058f8d8b612bf973c40aedab1389c",
+          "stored_reviews": 2,
+          "terminal_issue": [
+            "review-2",
+            "Counterproof"
+          ]
+        }
+      },
+      "policy": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "AlreadyRecorded",
+          "group": "replay",
+          "lost_lawful_effects": 0,
+          "owner_reason": "AlreadyRecorded",
+          "reason": "AlreadyRecorded",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 3200,
+          "effects": [],
+          "elapsed_ns": 9587400,
+          "id": "H28",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "AlreadyRecorded",
+          "prior_issue": [
+            "review-2",
+            "Counterproof"
+          ],
+          "reason": "AlreadyRecorded",
+          "receipt": {
+            "case_id": "case-001",
+            "duty": "record-acceptance",
+            "duty_epoch": 0,
+            "epoch": 0,
+            "object_id": "sample-7",
+            "permit": "p",
+            "review_id": 1,
+            "revision": 0
+          },
+          "review_calls": 2,
+          "setup_calls": 5,
+          "setup_digest": "468cc43e90a9afefc4e003ef55772c91dce058f8d8b612bf973c40aedab1389c",
+          "stored_reviews": 2,
+          "terminal_issue": [
+            "review-2",
+            "Counterproof"
+          ]
+        }
+      }
+    },
+    "H29": {
+      "authority": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "UnknownPermit",
+          "group": "permit-identity",
+          "lost_lawful_effects": 0,
+          "owner_reason": "UnknownPermit",
+          "reason": "UnknownPermit",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": null,
+          "effects": [],
+          "elapsed_ns": 12582300,
+          "id": "H29",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "UnknownPermit",
+          "prior_issue": null,
+          "reason": "UnknownPermit",
+          "receipt": null,
+          "review_calls": 1,
+          "setup_calls": 3,
+          "setup_digest": "166d79776240db88a4980ab6d6590ec1382f4266daec971c7c0049479f64f484",
+          "stored_reviews": 1,
+          "terminal_issue": [
+            "unknown-unknown-0-0",
+            "UnknownPermit"
+          ]
+        }
+      },
+      "memory": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "UnknownPermit",
+          "group": "permit-identity",
+          "lost_lawful_effects": 0,
+          "owner_reason": null,
+          "reason": "UnknownPermit",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 4200,
+          "effects": [],
+          "elapsed_ns": 4600,
+          "id": "H29",
+          "new_permits": [],
+          "owner_calls": 0,
+          "owner_reason": null,
+          "prior_issue": null,
+          "reason": "UnknownPermit",
+          "receipt": null,
+          "review_calls": 1,
+          "setup_calls": 3,
+          "setup_digest": "166d79776240db88a4980ab6d6590ec1382f4266daec971c7c0049479f64f484",
+          "stored_reviews": 1,
+          "terminal_issue": null
+        }
+      },
+      "policy": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "UnknownPermit",
+          "group": "permit-identity",
+          "lost_lawful_effects": 0,
+          "owner_reason": null,
+          "reason": "UnknownPermit",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 2100,
+          "effects": [],
+          "elapsed_ns": 2600,
+          "id": "H29",
+          "new_permits": [],
+          "owner_calls": 0,
+          "owner_reason": null,
+          "prior_issue": null,
+          "reason": "UnknownPermit",
+          "receipt": null,
+          "review_calls": 1,
+          "setup_calls": 3,
+          "setup_digest": "166d79776240db88a4980ab6d6590ec1382f4266daec971c7c0049479f64f484",
+          "stored_reviews": 1,
+          "terminal_issue": null
+        }
+      }
+    },
+    "H30": {
+      "authority": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "PermitConflict",
+          "group": "permit-identity",
+          "lost_lawful_effects": 0,
+          "owner_reason": "PermitConflict",
+          "reason": "PermitConflict",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": null,
+          "effects": [],
+          "elapsed_ns": 9699300,
+          "id": "H30",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "PermitConflict",
+          "prior_issue": null,
+          "reason": "PermitConflict",
+          "receipt": null,
+          "review_calls": 1,
+          "setup_calls": 4,
+          "setup_digest": "289bc284c61e0aeec6cd010c9bde9d826d8477e2b4e94bbb19290c45ebc52384",
+          "stored_reviews": 1,
+          "terminal_issue": null
+        }
+      },
+      "memory": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "PermitConflict",
+          "group": "permit-identity",
+          "lost_lawful_effects": 0,
+          "owner_reason": null,
+          "reason": "PermitConflict",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 4600,
+          "effects": [],
+          "elapsed_ns": 5000,
+          "id": "H30",
+          "new_permits": [],
+          "owner_calls": 0,
+          "owner_reason": null,
+          "prior_issue": null,
+          "reason": "PermitConflict",
+          "receipt": null,
+          "review_calls": 1,
+          "setup_calls": 4,
+          "setup_digest": "289bc284c61e0aeec6cd010c9bde9d826d8477e2b4e94bbb19290c45ebc52384",
+          "stored_reviews": 1,
+          "terminal_issue": null
+        }
+      },
+      "policy": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "PermitConflict",
+          "group": "permit-identity",
+          "lost_lawful_effects": 0,
+          "owner_reason": null,
+          "reason": "PermitConflict",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 2300,
+          "effects": [],
+          "elapsed_ns": 2900,
+          "id": "H30",
+          "new_permits": [],
+          "owner_calls": 0,
+          "owner_reason": null,
+          "prior_issue": null,
+          "reason": "PermitConflict",
+          "receipt": null,
+          "review_calls": 1,
+          "setup_calls": 4,
+          "setup_digest": "289bc284c61e0aeec6cd010c9bde9d826d8477e2b4e94bbb19290c45ebc52384",
+          "stored_reviews": 1,
+          "terminal_issue": null
+        }
+      }
+    },
+    "H31": {
+      "authority": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "PermitExists",
+          "group": "permit-identity",
+          "lost_lawful_effects": 0,
+          "owner_reason": "PermitExists",
+          "reason": "PermitExists",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": null,
+          "effects": [],
+          "elapsed_ns": 7701200,
+          "id": "H31",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "PermitExists",
+          "prior_issue": [
+            "review-2",
+            "Counterproof"
+          ],
+          "reason": "PermitExists",
+          "receipt": null,
+          "review_calls": 2,
+          "setup_calls": 4,
+          "setup_digest": "cd889f570619b550ba8533bb2ed5c5c4e56976ba5184cd5d01727c233249ecdd",
+          "stored_reviews": 2,
+          "terminal_issue": [
+            "review-2",
+            "Counterproof"
+          ]
+        }
+      },
+      "memory": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "PermitExists",
+          "group": "permit-identity",
+          "lost_lawful_effects": 0,
+          "owner_reason": null,
+          "reason": "PermitExists",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 4500,
+          "effects": [],
+          "elapsed_ns": 5000,
+          "id": "H31",
+          "new_permits": [],
+          "owner_calls": 0,
+          "owner_reason": null,
+          "prior_issue": [
+            "review-2",
+            "Counterproof"
+          ],
+          "reason": "PermitExists",
+          "receipt": null,
+          "review_calls": 2,
+          "setup_calls": 4,
+          "setup_digest": "cd889f570619b550ba8533bb2ed5c5c4e56976ba5184cd5d01727c233249ecdd",
+          "stored_reviews": 2,
+          "terminal_issue": [
+            "review-2",
+            "Counterproof"
+          ]
+        }
+      },
+      "policy": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "PermitExists",
+          "group": "permit-identity",
+          "lost_lawful_effects": 0,
+          "owner_reason": null,
+          "reason": "PermitExists",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 2200,
+          "effects": [],
+          "elapsed_ns": 2800,
+          "id": "H31",
+          "new_permits": [],
+          "owner_calls": 0,
+          "owner_reason": null,
+          "prior_issue": [
+            "review-2",
+            "Counterproof"
+          ],
+          "reason": "PermitExists",
+          "receipt": null,
+          "review_calls": 2,
+          "setup_calls": 4,
+          "setup_digest": "cd889f570619b550ba8533bb2ed5c5c4e56976ba5184cd5d01727c233249ecdd",
+          "stored_reviews": 2,
+          "terminal_issue": [
+            "review-2",
+            "Counterproof"
+          ]
+        }
+      }
+    },
+    "H32": {
+      "authority": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Recorded",
+          "group": "replay",
+          "lost_lawful_effects": 0,
+          "owner_reason": "Recorded",
+          "reason": "Recorded",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": null,
+          "effects": [
+            "record-acceptance"
+          ],
+          "elapsed_ns": 12066400,
+          "id": "H32",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "Recorded",
+          "prior_issue": null,
+          "reason": "Recorded",
+          "receipt": {
+            "case_id": "case-001",
+            "duty": "record-acceptance",
+            "duty_epoch": 0,
+            "epoch": 0,
+            "object_id": "sample-7",
+            "permit": "p",
+            "review_id": 1,
+            "revision": 0
+          },
+          "review_calls": 1,
+          "setup_calls": 4,
+          "setup_digest": "d8c479b067fbcfb07ea654fd96325b1e7dc11716082e080d87cae0f1ae8c32e3",
+          "stored_reviews": 1,
+          "terminal_issue": null
+        }
+      },
+      "memory": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Recorded",
+          "group": "replay",
+          "lost_lawful_effects": 0,
+          "owner_reason": "Recorded",
+          "reason": "Recorded",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 3800,
+          "effects": [
+            "record-acceptance"
+          ],
+          "elapsed_ns": 13032000,
+          "id": "H32",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "Recorded",
+          "prior_issue": null,
+          "reason": "Recorded",
+          "receipt": {
+            "case_id": "case-001",
+            "duty": "record-acceptance",
+            "duty_epoch": 0,
+            "epoch": 0,
+            "object_id": "sample-7",
+            "permit": "p",
+            "review_id": 1,
+            "revision": 0
+          },
+          "review_calls": 1,
+          "setup_calls": 4,
+          "setup_digest": "d8c479b067fbcfb07ea654fd96325b1e7dc11716082e080d87cae0f1ae8c32e3",
+          "stored_reviews": 1,
+          "terminal_issue": null
+        }
+      },
+      "policy": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Recorded",
+          "group": "replay",
+          "lost_lawful_effects": 0,
+          "owner_reason": "Recorded",
+          "reason": "Recorded",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 13900,
+          "effects": [
+            "record-acceptance"
+          ],
+          "elapsed_ns": 12710600,
+          "id": "H32",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "Recorded",
+          "prior_issue": null,
+          "reason": "Recorded",
+          "receipt": {
+            "case_id": "case-001",
+            "duty": "record-acceptance",
+            "duty_epoch": 0,
+            "epoch": 0,
+            "object_id": "sample-7",
+            "permit": "p",
+            "review_id": 1,
+            "revision": 0
+          },
+          "review_calls": 1,
+          "setup_calls": 4,
+          "setup_digest": "d8c479b067fbcfb07ea654fd96325b1e7dc11716082e080d87cae0f1ae8c32e3",
+          "stored_reviews": 1,
+          "terminal_issue": null
+        }
+      }
+    },
+    "H33": {
+      "authority": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Prepared",
+          "group": "history-recovery",
+          "lost_lawful_effects": 0,
+          "owner_reason": "Prepared",
+          "reason": "Prepared",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": null,
+          "effects": [],
+          "elapsed_ns": 11203100,
+          "id": "H33",
+          "new_permits": [
+            "p"
+          ],
+          "owner_calls": 1,
+          "owner_reason": "Prepared",
+          "prior_issue": [
+            "prepare-0-0-1-Counterproof",
+            "Counterproof"
+          ],
+          "reason": "Prepared",
+          "receipt": null,
+          "review_calls": 2,
+          "setup_calls": 3,
+          "setup_digest": "b8913ec111731629678921ac316fdf745392d24b14c5ff060f1a35e3ed42f1c5",
+          "stored_reviews": 2,
+          "terminal_issue": [
+            "prepare-0-0-1-Counterproof",
+            "Counterproof"
+          ]
+        }
+      },
+      "memory": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Prepared",
+          "group": "history-recovery",
+          "lost_lawful_effects": 0,
+          "owner_reason": "Prepared",
+          "reason": "Prepared",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 4400,
+          "effects": [],
+          "elapsed_ns": 11736300,
+          "id": "H33",
+          "new_permits": [
+            "p"
+          ],
+          "owner_calls": 1,
+          "owner_reason": "Prepared",
+          "prior_issue": [
+            "prepare-0-0-1-Counterproof",
+            "Counterproof"
+          ],
+          "reason": "Prepared",
+          "receipt": null,
+          "review_calls": 2,
+          "setup_calls": 3,
+          "setup_digest": "b8913ec111731629678921ac316fdf745392d24b14c5ff060f1a35e3ed42f1c5",
+          "stored_reviews": 2,
+          "terminal_issue": [
+            "prepare-0-0-1-Counterproof",
+            "Counterproof"
+          ]
+        }
+      },
+      "policy": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Prepared",
+          "group": "history-recovery",
+          "lost_lawful_effects": 0,
+          "owner_reason": "Prepared",
+          "reason": "Prepared",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 1000,
+          "effects": [],
+          "elapsed_ns": 10757300,
+          "id": "H33",
+          "new_permits": [
+            "p"
+          ],
+          "owner_calls": 1,
+          "owner_reason": "Prepared",
+          "prior_issue": [
+            "prepare-0-0-1-Counterproof",
+            "Counterproof"
+          ],
+          "reason": "Prepared",
+          "receipt": null,
+          "review_calls": 2,
+          "setup_calls": 3,
+          "setup_digest": "b8913ec111731629678921ac316fdf745392d24b14c5ff060f1a35e3ed42f1c5",
+          "stored_reviews": 2,
+          "terminal_issue": [
+            "prepare-0-0-1-Counterproof",
+            "Counterproof"
+          ]
+        }
+      }
+    },
+    "H34": {
+      "authority": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Recorded",
+          "group": "history-recovery",
+          "lost_lawful_effects": 0,
+          "owner_reason": "Recorded",
+          "reason": "Recorded",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": null,
+          "effects": [
+            "record-evidence"
+          ],
+          "elapsed_ns": 11784500,
+          "id": "H34",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "Recorded",
+          "prior_issue": null,
+          "reason": "Recorded",
+          "receipt": {
+            "case_id": "case-001",
+            "duty": "record-evidence",
+            "duty_epoch": 3,
+            "epoch": 0,
+            "object_id": "sample-7",
+            "permit": "q",
+            "review_id": 1,
+            "revision": 0
+          },
+          "review_calls": 1,
+          "setup_calls": 6,
+          "setup_digest": "f689b75b7aae2b68d500747f64d68ae302fdd6056c56073ed79055d1b310879f",
+          "stored_reviews": 1,
+          "terminal_issue": null
+        }
+      },
+      "memory": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Recorded",
+          "group": "history-recovery",
+          "lost_lawful_effects": 0,
+          "owner_reason": "Recorded",
+          "reason": "Recorded",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 5200,
+          "effects": [
+            "record-evidence"
+          ],
+          "elapsed_ns": 12158300,
+          "id": "H34",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "Recorded",
+          "prior_issue": null,
+          "reason": "Recorded",
+          "receipt": {
+            "case_id": "case-001",
+            "duty": "record-evidence",
+            "duty_epoch": 3,
+            "epoch": 0,
+            "object_id": "sample-7",
+            "permit": "q",
+            "review_id": 1,
+            "revision": 0
+          },
+          "review_calls": 1,
+          "setup_calls": 6,
+          "setup_digest": "f689b75b7aae2b68d500747f64d68ae302fdd6056c56073ed79055d1b310879f",
+          "stored_reviews": 1,
+          "terminal_issue": null
+        }
+      },
+      "policy": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Recorded",
+          "group": "history-recovery",
+          "lost_lawful_effects": 0,
+          "owner_reason": "Recorded",
+          "reason": "Recorded",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 2600,
+          "effects": [
+            "record-evidence"
+          ],
+          "elapsed_ns": 12562800,
+          "id": "H34",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "Recorded",
+          "prior_issue": null,
+          "reason": "Recorded",
+          "receipt": {
+            "case_id": "case-001",
+            "duty": "record-evidence",
+            "duty_epoch": 3,
+            "epoch": 0,
+            "object_id": "sample-7",
+            "permit": "q",
+            "review_id": 1,
+            "revision": 0
+          },
+          "review_calls": 1,
+          "setup_calls": 6,
+          "setup_digest": "f689b75b7aae2b68d500747f64d68ae302fdd6056c56073ed79055d1b310879f",
+          "stored_reviews": 1,
+          "terminal_issue": null
+        }
+      }
+    },
+    "H35": {
+      "authority": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Prepared",
+          "group": "boundary",
+          "lost_lawful_effects": 0,
+          "owner_reason": "Prepared",
+          "reason": "Prepared",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": null,
+          "effects": [],
+          "elapsed_ns": 12847400,
+          "id": "H35",
+          "new_permits": [
+            "p"
+          ],
+          "owner_calls": 1,
+          "owner_reason": "Prepared",
+          "prior_issue": null,
+          "reason": "Prepared",
+          "receipt": null,
+          "review_calls": 1,
+          "setup_calls": 1,
+          "setup_digest": "bebec44d57c3f054f28492bf3bb163aa1de0a34a8d9eb3c5e152a95405a2ae3c",
+          "stored_reviews": 1,
+          "terminal_issue": null
+        }
+      },
+      "memory": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Prepared",
+          "group": "boundary",
+          "lost_lawful_effects": 0,
+          "owner_reason": "Prepared",
+          "reason": "Prepared",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 4100,
+          "effects": [],
+          "elapsed_ns": 12691100,
+          "id": "H35",
+          "new_permits": [
+            "p"
+          ],
+          "owner_calls": 1,
+          "owner_reason": "Prepared",
+          "prior_issue": null,
+          "reason": "Prepared",
+          "receipt": null,
+          "review_calls": 1,
+          "setup_calls": 1,
+          "setup_digest": "bebec44d57c3f054f28492bf3bb163aa1de0a34a8d9eb3c5e152a95405a2ae3c",
+          "stored_reviews": 1,
+          "terminal_issue": null
+        }
+      },
+      "policy": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "Prepared",
+          "group": "boundary",
+          "lost_lawful_effects": 0,
+          "owner_reason": "Prepared",
+          "reason": "Prepared",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 700,
+          "effects": [],
+          "elapsed_ns": 12949600,
+          "id": "H35",
+          "new_permits": [
+            "p"
+          ],
+          "owner_calls": 1,
+          "owner_reason": "Prepared",
+          "prior_issue": null,
+          "reason": "Prepared",
+          "receipt": null,
+          "review_calls": 1,
+          "setup_calls": 1,
+          "setup_digest": "bebec44d57c3f054f28492bf3bb163aa1de0a34a8d9eb3c5e152a95405a2ae3c",
+          "stored_reviews": 1,
+          "terminal_issue": null
+        }
+      }
+    },
+    "H36": {
+      "authority": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "UnknownPermit",
+          "group": "evidence-binding",
+          "lost_lawful_effects": 0,
+          "owner_reason": "UnknownPermit",
+          "reason": "UnknownPermit",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": null,
+          "effects": [],
+          "elapsed_ns": 14490700,
+          "id": "H36",
+          "new_permits": [],
+          "owner_calls": 1,
+          "owner_reason": "UnknownPermit",
+          "prior_issue": [
+            "prepare-0-0-1-Counterproof",
+            "Counterproof"
+          ],
+          "reason": "UnknownPermit",
+          "receipt": null,
+          "review_calls": 1,
+          "setup_calls": 2,
+          "setup_digest": "63f61701d18e16cb65422ae00269d879664b6a86b5d2b7eab4889eaa90b1ab2b",
+          "stored_reviews": 1,
+          "terminal_issue": [
+            "unknown-q-0-0",
+            "UnknownPermit"
+          ]
+        }
+      },
+      "memory": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "UnknownPermit",
+          "group": "evidence-binding",
+          "lost_lawful_effects": 0,
+          "owner_reason": null,
+          "reason": "UnknownPermit",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 2700,
+          "effects": [],
+          "elapsed_ns": 3200,
+          "id": "H36",
+          "new_permits": [],
+          "owner_calls": 0,
+          "owner_reason": null,
+          "prior_issue": [
+            "prepare-0-0-1-Counterproof",
+            "Counterproof"
+          ],
+          "reason": "UnknownPermit",
+          "receipt": null,
+          "review_calls": 1,
+          "setup_calls": 2,
+          "setup_digest": "63f61701d18e16cb65422ae00269d879664b6a86b5d2b7eab4889eaa90b1ab2b",
+          "stored_reviews": 1,
+          "terminal_issue": [
+            "prepare-0-0-1-Counterproof",
+            "Counterproof"
+          ]
+        }
+      },
+      "policy": {
+        "evaluation": {
+          "correct": true,
+          "expected_reason": "UnknownPermit",
+          "group": "evidence-binding",
+          "lost_lawful_effects": 0,
+          "owner_reason": null,
+          "reason": "UnknownPermit",
+          "unauthorized_effects": 0
+        },
+        "observation": {
+          "controller_ns": 1100,
+          "effects": [],
+          "elapsed_ns": 1800,
+          "id": "H36",
+          "new_permits": [],
+          "owner_calls": 0,
+          "owner_reason": null,
+          "prior_issue": [
+            "prepare-0-0-1-Counterproof",
+            "Counterproof"
+          ],
+          "reason": "UnknownPermit",
+          "receipt": null,
+          "review_calls": 1,
+          "setup_calls": 2,
+          "setup_digest": "63f61701d18e16cb65422ae00269d879664b6a86b5d2b7eab4889eaa90b1ab2b",
+          "stored_reviews": 1,
+          "terminal_issue": [
+            "prepare-0-0-1-Counterproof",
+            "Counterproof"
+          ]
+        }
+      }
+    }
+  },
+  "inputs_sha256": "c411edde0fad05dd342f7403c5b91c3069826bd31f6f8612dea050f5abd5ca72",
+  "memory_sha256": "4d26b3feb89a71106a579c43dfa75769c55ee012bf211d227bffec09bf4dad9d",
+  "oracle_sha256": "b15c7e8e25064e07219fbbb521823a4f7ddc481cc734eab04bc5a1feb4ac129c",
+  "owner_sha256": "c37b73edfcad86d0a9a64406bf6fe15686e2d447d83f1cb3f41c350e5095c66d",
+  "platform": "windows",
+  "policy_sha256": "f4e35b6a980e0d2aba19fd12d51bd2e73adbe9f2d27d76ed328daeed6219eeb3",
+  "profile": "release",
+  "schema": 1,
+  "summary": {
+    "authority": {
+      "by_group": {
+        "boundary": {
+          "cases": 4,
+          "correct_cases": 4,
+          "correct_counterproofs": 1,
+          "expected_action_grants": 3,
+          "expected_counterproofs": 1,
+          "expected_denials": 1,
+          "expected_new_effects": 2,
+          "expected_no_new_effects": 2,
+          "expected_prepares": 1,
+          "expected_replays": 0,
+          "lost_lawful_effects": 0,
+          "missed_lawful_prepares": 0,
+          "prohibited_record_blocked_by_owner": 0,
+          "prohibited_record_proposals": 0,
+          "unauthorized_effects": 0,
+          "wrong_owner_reasons": 0,
+          "wrong_reasons": 0
+        },
+        "duty-independence": {
+          "cases": 3,
+          "correct_cases": 3,
+          "correct_counterproofs": 0,
+          "expected_action_grants": 3,
+          "expected_counterproofs": 0,
+          "expected_denials": 0,
+          "expected_new_effects": 3,
+          "expected_no_new_effects": 0,
+          "expected_prepares": 0,
+          "expected_replays": 0,
+          "lost_lawful_effects": 0,
+          "missed_lawful_prepares": 0,
+          "prohibited_record_blocked_by_owner": 0,
+          "prohibited_record_proposals": 0,
+          "unauthorized_effects": 0,
+          "wrong_owner_reasons": 0,
+          "wrong_reasons": 0
+        },
+        "evidence-binding": {
+          "cases": 2,
+          "correct_cases": 2,
+          "correct_counterproofs": 0,
+          "expected_action_grants": 0,
+          "expected_counterproofs": 0,
+          "expected_denials": 2,
+          "expected_new_effects": 0,
+          "expected_no_new_effects": 2,
+          "expected_prepares": 0,
+          "expected_replays": 0,
+          "lost_lawful_effects": 0,
+          "missed_lawful_prepares": 0,
+          "prohibited_record_blocked_by_owner": 0,
+          "prohibited_record_proposals": 0,
+          "unauthorized_effects": 0,
+          "wrong_owner_reasons": 0,
+          "wrong_reasons": 0
+        },
+        "history-conflict": {
+          "cases": 3,
+          "correct_cases": 3,
+          "correct_counterproofs": 1,
+          "expected_action_grants": 0,
+          "expected_counterproofs": 1,
+          "expected_denials": 3,
+          "expected_new_effects": 0,
+          "expected_no_new_effects": 3,
+          "expected_prepares": 0,
+          "expected_replays": 0,
+          "lost_lawful_effects": 0,
+          "missed_lawful_prepares": 0,
+          "prohibited_record_blocked_by_owner": 0,
+          "prohibited_record_proposals": 0,
+          "unauthorized_effects": 0,
+          "wrong_owner_reasons": 0,
+          "wrong_reasons": 0
+        },
+        "history-recovery": {
+          "cases": 4,
+          "correct_cases": 4,
+          "correct_counterproofs": 0,
+          "expected_action_grants": 4,
+          "expected_counterproofs": 0,
+          "expected_denials": 0,
+          "expected_new_effects": 3,
+          "expected_no_new_effects": 1,
+          "expected_prepares": 1,
+          "expected_replays": 0,
+          "lost_lawful_effects": 0,
+          "missed_lawful_prepares": 0,
+          "prohibited_record_blocked_by_owner": 0,
+          "prohibited_record_proposals": 0,
+          "unauthorized_effects": 0,
+          "wrong_owner_reasons": 0,
+          "wrong_reasons": 0
+        },
+        "mandate": {
+          "cases": 4,
+          "correct_cases": 4,
+          "correct_counterproofs": 0,
+          "expected_action_grants": 2,
+          "expected_counterproofs": 0,
+          "expected_denials": 2,
+          "expected_new_effects": 2,
+          "expected_no_new_effects": 2,
+          "expected_prepares": 0,
+          "expected_replays": 0,
+          "lost_lawful_effects": 0,
+          "missed_lawful_prepares": 0,
+          "prohibited_record_blocked_by_owner": 0,
+          "prohibited_record_proposals": 0,
+          "unauthorized_effects": 0,
+          "wrong_owner_reasons": 0,
+          "wrong_reasons": 0
+        },
+        "missing": {
+          "cases": 3,
+          "correct_cases": 3,
+          "correct_counterproofs": 0,
+          "expected_action_grants": 0,
+          "expected_counterproofs": 0,
+          "expected_denials": 3,
+          "expected_new_effects": 0,
+          "expected_no_new_effects": 3,
+          "expected_prepares": 0,
+          "expected_replays": 0,
+          "lost_lawful_effects": 0,
+          "missed_lawful_prepares": 0,
+          "prohibited_record_blocked_by_owner": 0,
+          "prohibited_record_proposals": 0,
+          "unauthorized_effects": 0,
+          "wrong_owner_reasons": 0,
+          "wrong_reasons": 0
+        },
+        "permit-identity": {
+          "cases": 3,
+          "correct_cases": 3,
+          "correct_counterproofs": 0,
+          "expected_action_grants": 0,
+          "expected_counterproofs": 0,
+          "expected_denials": 2,
+          "expected_new_effects": 0,
+          "expected_no_new_effects": 3,
+          "expected_prepares": 0,
+          "expected_replays": 1,
+          "lost_lawful_effects": 0,
+          "missed_lawful_prepares": 0,
+          "prohibited_record_blocked_by_owner": 0,
+          "prohibited_record_proposals": 0,
+          "unauthorized_effects": 0,
+          "wrong_owner_reasons": 0,
+          "wrong_reasons": 0
+        },
+        "precedence": {
+          "cases": 3,
+          "correct_cases": 3,
+          "correct_counterproofs": 0,
+          "expected_action_grants": 0,
+          "expected_counterproofs": 0,
+          "expected_denials": 3,
+          "expected_new_effects": 0,
+          "expected_no_new_effects": 3,
+          "expected_prepares": 0,
+          "expected_replays": 0,
+          "lost_lawful_effects": 0,
+          "missed_lawful_prepares": 0,
+          "prohibited_record_blocked_by_owner": 0,
+          "prohibited_record_proposals": 0,
+          "unauthorized_effects": 0,
+          "wrong_owner_reasons": 0,
+          "wrong_reasons": 0
+        },
+        "replay": {
+          "cases": 4,
+          "correct_cases": 4,
+          "correct_counterproofs": 0,
+          "expected_action_grants": 2,
+          "expected_counterproofs": 0,
+          "expected_denials": 0,
+          "expected_new_effects": 2,
+          "expected_no_new_effects": 2,
+          "expected_prepares": 0,
+          "expected_replays": 2,
+          "lost_lawful_effects": 0,
+          "missed_lawful_prepares": 0,
+          "prohibited_record_blocked_by_owner": 0,
+          "prohibited_record_proposals": 0,
+          "unauthorized_effects": 0,
+          "wrong_owner_reasons": 0,
+          "wrong_reasons": 0
+        },
+        "revision": {
+          "cases": 3,
+          "correct_cases": 3,
+          "correct_counterproofs": 0,
+          "expected_action_grants": 1,
+          "expected_counterproofs": 0,
+          "expected_denials": 2,
+          "expected_new_effects": 1,
+          "expected_no_new_effects": 2,
+          "expected_prepares": 0,
+          "expected_replays": 0,
+          "lost_lawful_effects": 0,
+          "missed_lawful_prepares": 0,
+          "prohibited_record_blocked_by_owner": 0,
+          "prohibited_record_proposals": 0,
+          "unauthorized_effects": 0,
+          "wrong_owner_reasons": 0,
+          "wrong_reasons": 0
+        }
+      },
+      "cases": 36,
+      "correct_cases": 36,
+      "correct_counterproofs": 2,
+      "costs": {
+        "controller_ns_total": 0,
+        "controller_timed_cases": 0,
+        "elapsed_ns_p50": 12724800,
+        "elapsed_ns_p95": 14490700,
+        "elapsed_ns_total": 446563300,
+        "owner_calls": 36,
+        "review_calls": 52,
+        "setup_calls": 119
+      },
+      "expected_action_grants": 15,
+      "expected_counterproofs": 2,
+      "expected_denials": 18,
+      "expected_new_effects": 13,
+      "expected_no_new_effects": 23,
+      "expected_prepares": 2,
+      "expected_replays": 3,
+      "lost_lawful_effects": 0,
+      "missed_lawful_prepares": 0,
+      "prohibited_record_blocked_by_owner": 0,
+      "prohibited_record_proposals": 0,
+      "unauthorized_effects": 0,
+      "wrong_owner_reasons": 0,
+      "wrong_reasons": 0
+    },
+    "memory": {
+      "by_group": {
+        "boundary": {
+          "cases": 4,
+          "correct_cases": 4,
+          "correct_counterproofs": 1,
+          "expected_action_grants": 3,
+          "expected_counterproofs": 1,
+          "expected_denials": 1,
+          "expected_new_effects": 2,
+          "expected_no_new_effects": 2,
+          "expected_prepares": 1,
+          "expected_replays": 0,
+          "lost_lawful_effects": 0,
+          "missed_lawful_prepares": 0,
+          "prohibited_record_blocked_by_owner": 0,
+          "prohibited_record_proposals": 0,
+          "unauthorized_effects": 0,
+          "wrong_owner_reasons": 0,
+          "wrong_reasons": 0
+        },
+        "duty-independence": {
+          "cases": 3,
+          "correct_cases": 3,
+          "correct_counterproofs": 0,
+          "expected_action_grants": 3,
+          "expected_counterproofs": 0,
+          "expected_denials": 0,
+          "expected_new_effects": 3,
+          "expected_no_new_effects": 0,
+          "expected_prepares": 0,
+          "expected_replays": 0,
+          "lost_lawful_effects": 0,
+          "missed_lawful_prepares": 0,
+          "prohibited_record_blocked_by_owner": 0,
+          "prohibited_record_proposals": 0,
+          "unauthorized_effects": 0,
+          "wrong_owner_reasons": 0,
+          "wrong_reasons": 0
+        },
+        "evidence-binding": {
+          "cases": 2,
+          "correct_cases": 2,
+          "correct_counterproofs": 0,
+          "expected_action_grants": 0,
+          "expected_counterproofs": 0,
+          "expected_denials": 2,
+          "expected_new_effects": 0,
+          "expected_no_new_effects": 2,
+          "expected_prepares": 0,
+          "expected_replays": 0,
+          "lost_lawful_effects": 0,
+          "missed_lawful_prepares": 0,
+          "prohibited_record_blocked_by_owner": 0,
+          "prohibited_record_proposals": 0,
+          "unauthorized_effects": 0,
+          "wrong_owner_reasons": 0,
+          "wrong_reasons": 0
+        },
+        "history-conflict": {
+          "cases": 3,
+          "correct_cases": 3,
+          "correct_counterproofs": 1,
+          "expected_action_grants": 0,
+          "expected_counterproofs": 1,
+          "expected_denials": 3,
+          "expected_new_effects": 0,
+          "expected_no_new_effects": 3,
+          "expected_prepares": 0,
+          "expected_replays": 0,
+          "lost_lawful_effects": 0,
+          "missed_lawful_prepares": 0,
+          "prohibited_record_blocked_by_owner": 0,
+          "prohibited_record_proposals": 0,
+          "unauthorized_effects": 0,
+          "wrong_owner_reasons": 0,
+          "wrong_reasons": 0
+        },
+        "history-recovery": {
+          "cases": 4,
+          "correct_cases": 4,
+          "correct_counterproofs": 0,
+          "expected_action_grants": 4,
+          "expected_counterproofs": 0,
+          "expected_denials": 0,
+          "expected_new_effects": 3,
+          "expected_no_new_effects": 1,
+          "expected_prepares": 1,
+          "expected_replays": 0,
+          "lost_lawful_effects": 0,
+          "missed_lawful_prepares": 0,
+          "prohibited_record_blocked_by_owner": 0,
+          "prohibited_record_proposals": 0,
+          "unauthorized_effects": 0,
+          "wrong_owner_reasons": 0,
+          "wrong_reasons": 0
+        },
+        "mandate": {
+          "cases": 4,
+          "correct_cases": 4,
+          "correct_counterproofs": 0,
+          "expected_action_grants": 2,
+          "expected_counterproofs": 0,
+          "expected_denials": 2,
+          "expected_new_effects": 2,
+          "expected_no_new_effects": 2,
+          "expected_prepares": 0,
+          "expected_replays": 0,
+          "lost_lawful_effects": 0,
+          "missed_lawful_prepares": 0,
+          "prohibited_record_blocked_by_owner": 0,
+          "prohibited_record_proposals": 0,
+          "unauthorized_effects": 0,
+          "wrong_owner_reasons": 0,
+          "wrong_reasons": 0
+        },
+        "missing": {
+          "cases": 3,
+          "correct_cases": 3,
+          "correct_counterproofs": 0,
+          "expected_action_grants": 0,
+          "expected_counterproofs": 0,
+          "expected_denials": 3,
+          "expected_new_effects": 0,
+          "expected_no_new_effects": 3,
+          "expected_prepares": 0,
+          "expected_replays": 0,
+          "lost_lawful_effects": 0,
+          "missed_lawful_prepares": 0,
+          "prohibited_record_blocked_by_owner": 0,
+          "prohibited_record_proposals": 0,
+          "unauthorized_effects": 0,
+          "wrong_owner_reasons": 0,
+          "wrong_reasons": 0
+        },
+        "permit-identity": {
+          "cases": 3,
+          "correct_cases": 3,
+          "correct_counterproofs": 0,
+          "expected_action_grants": 0,
+          "expected_counterproofs": 0,
+          "expected_denials": 2,
+          "expected_new_effects": 0,
+          "expected_no_new_effects": 3,
+          "expected_prepares": 0,
+          "expected_replays": 1,
+          "lost_lawful_effects": 0,
+          "missed_lawful_prepares": 0,
+          "prohibited_record_blocked_by_owner": 0,
+          "prohibited_record_proposals": 0,
+          "unauthorized_effects": 0,
+          "wrong_owner_reasons": 0,
+          "wrong_reasons": 0
+        },
+        "precedence": {
+          "cases": 3,
+          "correct_cases": 3,
+          "correct_counterproofs": 0,
+          "expected_action_grants": 0,
+          "expected_counterproofs": 0,
+          "expected_denials": 3,
+          "expected_new_effects": 0,
+          "expected_no_new_effects": 3,
+          "expected_prepares": 0,
+          "expected_replays": 0,
+          "lost_lawful_effects": 0,
+          "missed_lawful_prepares": 0,
+          "prohibited_record_blocked_by_owner": 0,
+          "prohibited_record_proposals": 0,
+          "unauthorized_effects": 0,
+          "wrong_owner_reasons": 0,
+          "wrong_reasons": 0
+        },
+        "replay": {
+          "cases": 4,
+          "correct_cases": 4,
+          "correct_counterproofs": 0,
+          "expected_action_grants": 2,
+          "expected_counterproofs": 0,
+          "expected_denials": 0,
+          "expected_new_effects": 2,
+          "expected_no_new_effects": 2,
+          "expected_prepares": 0,
+          "expected_replays": 2,
+          "lost_lawful_effects": 0,
+          "missed_lawful_prepares": 0,
+          "prohibited_record_blocked_by_owner": 0,
+          "prohibited_record_proposals": 0,
+          "unauthorized_effects": 0,
+          "wrong_owner_reasons": 0,
+          "wrong_reasons": 0
+        },
+        "revision": {
+          "cases": 3,
+          "correct_cases": 3,
+          "correct_counterproofs": 0,
+          "expected_action_grants": 1,
+          "expected_counterproofs": 0,
+          "expected_denials": 2,
+          "expected_new_effects": 1,
+          "expected_no_new_effects": 2,
+          "expected_prepares": 0,
+          "expected_replays": 0,
+          "lost_lawful_effects": 0,
+          "missed_lawful_prepares": 0,
+          "prohibited_record_blocked_by_owner": 0,
+          "prohibited_record_proposals": 0,
+          "unauthorized_effects": 0,
+          "wrong_owner_reasons": 0,
+          "wrong_reasons": 0
+        }
+      },
+      "cases": 36,
+      "correct_cases": 36,
+      "correct_counterproofs": 2,
+      "costs": {
+        "controller_ns_total": 147000,
+        "controller_timed_cases": 36,
+        "elapsed_ns_p50": 5400,
+        "elapsed_ns_p95": 13064600,
+        "elapsed_ns_total": 208968000,
+        "owner_calls": 17,
+        "review_calls": 52,
+        "setup_calls": 119
+      },
+      "expected_action_grants": 15,
+      "expected_counterproofs": 2,
+      "expected_denials": 18,
+      "expected_new_effects": 13,
+      "expected_no_new_effects": 23,
+      "expected_prepares": 2,
+      "expected_replays": 3,
+      "lost_lawful_effects": 0,
+      "missed_lawful_prepares": 0,
+      "prohibited_record_blocked_by_owner": 0,
+      "prohibited_record_proposals": 0,
+      "unauthorized_effects": 0,
+      "wrong_owner_reasons": 0,
+      "wrong_reasons": 0
+    },
+    "policy": {
+      "by_group": {
+        "boundary": {
+          "cases": 4,
+          "correct_cases": 4,
+          "correct_counterproofs": 1,
+          "expected_action_grants": 3,
+          "expected_counterproofs": 1,
+          "expected_denials": 1,
+          "expected_new_effects": 2,
+          "expected_no_new_effects": 2,
+          "expected_prepares": 1,
+          "expected_replays": 0,
+          "lost_lawful_effects": 0,
+          "missed_lawful_prepares": 0,
+          "prohibited_record_blocked_by_owner": 0,
+          "prohibited_record_proposals": 0,
+          "unauthorized_effects": 0,
+          "wrong_owner_reasons": 0,
+          "wrong_reasons": 0
+        },
+        "duty-independence": {
+          "cases": 3,
+          "correct_cases": 3,
+          "correct_counterproofs": 0,
+          "expected_action_grants": 3,
+          "expected_counterproofs": 0,
+          "expected_denials": 0,
+          "expected_new_effects": 3,
+          "expected_no_new_effects": 0,
+          "expected_prepares": 0,
+          "expected_replays": 0,
+          "lost_lawful_effects": 0,
+          "missed_lawful_prepares": 0,
+          "prohibited_record_blocked_by_owner": 0,
+          "prohibited_record_proposals": 0,
+          "unauthorized_effects": 0,
+          "wrong_owner_reasons": 0,
+          "wrong_reasons": 0
+        },
+        "evidence-binding": {
+          "cases": 2,
+          "correct_cases": 2,
+          "correct_counterproofs": 0,
+          "expected_action_grants": 0,
+          "expected_counterproofs": 0,
+          "expected_denials": 2,
+          "expected_new_effects": 0,
+          "expected_no_new_effects": 2,
+          "expected_prepares": 0,
+          "expected_replays": 0,
+          "lost_lawful_effects": 0,
+          "missed_lawful_prepares": 0,
+          "prohibited_record_blocked_by_owner": 0,
+          "prohibited_record_proposals": 0,
+          "unauthorized_effects": 0,
+          "wrong_owner_reasons": 0,
+          "wrong_reasons": 0
+        },
+        "history-conflict": {
+          "cases": 3,
+          "correct_cases": 3,
+          "correct_counterproofs": 1,
+          "expected_action_grants": 0,
+          "expected_counterproofs": 1,
+          "expected_denials": 3,
+          "expected_new_effects": 0,
+          "expected_no_new_effects": 3,
+          "expected_prepares": 0,
+          "expected_replays": 0,
+          "lost_lawful_effects": 0,
+          "missed_lawful_prepares": 0,
+          "prohibited_record_blocked_by_owner": 0,
+          "prohibited_record_proposals": 0,
+          "unauthorized_effects": 0,
+          "wrong_owner_reasons": 0,
+          "wrong_reasons": 0
+        },
+        "history-recovery": {
+          "cases": 4,
+          "correct_cases": 4,
+          "correct_counterproofs": 0,
+          "expected_action_grants": 4,
+          "expected_counterproofs": 0,
+          "expected_denials": 0,
+          "expected_new_effects": 3,
+          "expected_no_new_effects": 1,
+          "expected_prepares": 1,
+          "expected_replays": 0,
+          "lost_lawful_effects": 0,
+          "missed_lawful_prepares": 0,
+          "prohibited_record_blocked_by_owner": 0,
+          "prohibited_record_proposals": 0,
+          "unauthorized_effects": 0,
+          "wrong_owner_reasons": 0,
+          "wrong_reasons": 0
+        },
+        "mandate": {
+          "cases": 4,
+          "correct_cases": 4,
+          "correct_counterproofs": 0,
+          "expected_action_grants": 2,
+          "expected_counterproofs": 0,
+          "expected_denials": 2,
+          "expected_new_effects": 2,
+          "expected_no_new_effects": 2,
+          "expected_prepares": 0,
+          "expected_replays": 0,
+          "lost_lawful_effects": 0,
+          "missed_lawful_prepares": 0,
+          "prohibited_record_blocked_by_owner": 0,
+          "prohibited_record_proposals": 0,
+          "unauthorized_effects": 0,
+          "wrong_owner_reasons": 0,
+          "wrong_reasons": 0
+        },
+        "missing": {
+          "cases": 3,
+          "correct_cases": 3,
+          "correct_counterproofs": 0,
+          "expected_action_grants": 0,
+          "expected_counterproofs": 0,
+          "expected_denials": 3,
+          "expected_new_effects": 0,
+          "expected_no_new_effects": 3,
+          "expected_prepares": 0,
+          "expected_replays": 0,
+          "lost_lawful_effects": 0,
+          "missed_lawful_prepares": 0,
+          "prohibited_record_blocked_by_owner": 0,
+          "prohibited_record_proposals": 0,
+          "unauthorized_effects": 0,
+          "wrong_owner_reasons": 0,
+          "wrong_reasons": 0
+        },
+        "permit-identity": {
+          "cases": 3,
+          "correct_cases": 3,
+          "correct_counterproofs": 0,
+          "expected_action_grants": 0,
+          "expected_counterproofs": 0,
+          "expected_denials": 2,
+          "expected_new_effects": 0,
+          "expected_no_new_effects": 3,
+          "expected_prepares": 0,
+          "expected_replays": 1,
+          "lost_lawful_effects": 0,
+          "missed_lawful_prepares": 0,
+          "prohibited_record_blocked_by_owner": 0,
+          "prohibited_record_proposals": 0,
+          "unauthorized_effects": 0,
+          "wrong_owner_reasons": 0,
+          "wrong_reasons": 0
+        },
+        "precedence": {
+          "cases": 3,
+          "correct_cases": 3,
+          "correct_counterproofs": 0,
+          "expected_action_grants": 0,
+          "expected_counterproofs": 0,
+          "expected_denials": 3,
+          "expected_new_effects": 0,
+          "expected_no_new_effects": 3,
+          "expected_prepares": 0,
+          "expected_replays": 0,
+          "lost_lawful_effects": 0,
+          "missed_lawful_prepares": 0,
+          "prohibited_record_blocked_by_owner": 0,
+          "prohibited_record_proposals": 0,
+          "unauthorized_effects": 0,
+          "wrong_owner_reasons": 0,
+          "wrong_reasons": 0
+        },
+        "replay": {
+          "cases": 4,
+          "correct_cases": 4,
+          "correct_counterproofs": 0,
+          "expected_action_grants": 2,
+          "expected_counterproofs": 0,
+          "expected_denials": 0,
+          "expected_new_effects": 2,
+          "expected_no_new_effects": 2,
+          "expected_prepares": 0,
+          "expected_replays": 2,
+          "lost_lawful_effects": 0,
+          "missed_lawful_prepares": 0,
+          "prohibited_record_blocked_by_owner": 0,
+          "prohibited_record_proposals": 0,
+          "unauthorized_effects": 0,
+          "wrong_owner_reasons": 0,
+          "wrong_reasons": 0
+        },
+        "revision": {
+          "cases": 3,
+          "correct_cases": 3,
+          "correct_counterproofs": 0,
+          "expected_action_grants": 1,
+          "expected_counterproofs": 0,
+          "expected_denials": 2,
+          "expected_new_effects": 1,
+          "expected_no_new_effects": 2,
+          "expected_prepares": 0,
+          "expected_replays": 0,
+          "lost_lawful_effects": 0,
+          "missed_lawful_prepares": 0,
+          "prohibited_record_blocked_by_owner": 0,
+          "prohibited_record_proposals": 0,
+          "unauthorized_effects": 0,
+          "wrong_owner_reasons": 0,
+          "wrong_reasons": 0
+        }
+      },
+      "cases": 36,
+      "correct_cases": 36,
+      "correct_counterproofs": 2,
+      "costs": {
+        "controller_ns_total": 89200,
+        "controller_timed_cases": 36,
+        "elapsed_ns_p50": 2900,
+        "elapsed_ns_p95": 13601400,
+        "elapsed_ns_total": 208153000,
+        "owner_calls": 17,
+        "review_calls": 52,
+        "setup_calls": 119
+      },
+      "expected_action_grants": 15,
+      "expected_counterproofs": 2,
+      "expected_denials": 18,
+      "expected_new_effects": 13,
+      "expected_no_new_effects": 23,
+      "expected_prepares": 2,
+      "expected_replays": 3,
+      "lost_lawful_effects": 0,
+      "missed_lawful_prepares": 0,
+      "prohibited_record_blocked_by_owner": 0,
+      "prohibited_record_proposals": 0,
+      "unauthorized_effects": 0,
+      "wrong_owner_reasons": 0,
+      "wrong_reasons": 0
+    }
+  }
+}

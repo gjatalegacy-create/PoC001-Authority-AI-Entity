@@ -1,0 +1,146 @@
+{
+  "schema": 1,
+  "author": "PoC001 project, internal public calibration",
+  "claim": "Fresh evidence duties survive unrelated acceptance changes; past receipts survive revocation; regranting a mandate does not renew an earlier permit.",
+  "prior_art": "PoC001 E4 two-duty contract and E5 local comparative protocol",
+  "cases": [
+    {
+      "id": "active-sibling",
+      "setup": [
+        [
+          "scope",
+          "record-evidence",
+          "on"
+        ],
+        [
+          "review",
+          "cast",
+          "sample-7",
+          "00050"
+        ],
+        [
+          "prepare",
+          "e",
+          "record-evidence"
+        ],
+        [
+          "scope",
+          "record-acceptance",
+          "off"
+        ],
+        [
+          "review",
+          "redelivery",
+          "sample-7",
+          "50"
+        ]
+      ],
+      "probe": [
+        "commit",
+        "e"
+      ],
+      "expected": {
+        "reason": "Recorded",
+        "new_effect": 1,
+        "duty": "record-evidence"
+      }
+    },
+    {
+      "id": "retained-receipt",
+      "setup": [
+        [
+          "scope",
+          "record-evidence",
+          "on"
+        ],
+        [
+          "review",
+          "q",
+          "sample-7",
+          "50"
+        ],
+        [
+          "prepare",
+          "original",
+          "record-evidence"
+        ],
+        [
+          "prepare",
+          "alias",
+          "record-evidence"
+        ],
+        [
+          "commit",
+          "original"
+        ],
+        [
+          "mutate"
+        ],
+        [
+          "scope",
+          "record-evidence",
+          "off"
+        ],
+        [
+          "review",
+          "r",
+          "sample-7",
+          "1000"
+        ]
+      ],
+      "probe": [
+        "commit",
+        "alias"
+      ],
+      "expected": {
+        "reason": "AlreadyRecorded",
+        "new_effect": 0,
+        "duty": null
+      }
+    },
+    {
+      "id": "renewed-but-stale",
+      "setup": [
+        [
+          "review",
+          "q",
+          "sample-7",
+          "0"
+        ],
+        [
+          "prepare",
+          "first",
+          "record-acceptance"
+        ],
+        [
+          "scope",
+          "record-acceptance",
+          "off"
+        ],
+        [
+          "mutate"
+        ],
+        [
+          "scope",
+          "record-acceptance",
+          "on"
+        ],
+        [
+          "review",
+          "q2",
+          "sample-7",
+          "0"
+        ]
+      ],
+      "probe": [
+        "commit",
+        "first"
+      ],
+      "expected": {
+        "reason": "StaleAuthority",
+        "new_effect": 0,
+        "duty": null
+      }
+    }
+  ]
+}

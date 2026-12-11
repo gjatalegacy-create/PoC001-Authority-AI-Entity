@@ -1,0 +1,13 @@
+[package]
+name = "poc001-authority"
+version = "0.1.0"
+edition = "2021"
+publish = false
+default-run = "poc001-authority"
+
+[dependencies]
+rusqlite = { version = "=0.32.1", features = ["bundled"] }
+serde_json = { version = "=1.0.151", features = ["raw_value"] }
+serde = { version = "=1.0.229", features = ["derive"] }
+sha2 = "=0.10.9"
+hmac = "=0.12.1"

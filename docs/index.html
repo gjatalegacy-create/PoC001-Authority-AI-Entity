@@ -1,0 +1,75 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="citation_title" content="PoC001 Authority AI Entity: Mandated Effects and Durable Reasons After Restart">
+<meta name="citation_author" content="Gjata, Bledar">
+<meta name="citation_publication_date" content="2026/12/11">
+<meta name="citation_pdf_url" content="https://gjatalegacy-create.github.io/PoC001-Authority-AI-Entity/report.pdf">
+<meta name="citation_abstract_html_url" content="https://gjatalegacy-create.github.io/PoC001-Authority-AI-Entity/">
+<meta name="citation_technical_report_number" content="PoC001-E6-v1">
+<meta name="citation_language" content="en">
+<meta name="description" content="When two systems refuse the same request for the same reason, what can a later process verify? We compared an ESS-MAI-derived Authority AI owner, a deterministic agent with memory, and a policy evaluator on 36 reserved terminal requests for a synthetic sample. Each implementation returned the expected reason in all 36 cases and produced all 13 required durable effects, with zero unauthorized effects. The implementations differed in where the refusal was recorded. After restart, the owner could witness a refusal it had recorded. Both comparators could obtain the same witness by forwarding the request within the shared call budget. A clean Windows rebuild reproduced the results in debug and release. This author-side experiment supports a bounded claim about auditable delegation and leaves independent reproduction open.">
+<title>PoC001 Authority AI Entity: Mandated Effects and Durable Reasons After Restart</title><link rel="canonical" href="https://gjatalegacy-create.github.io/PoC001-Authority-AI-Entity/"><script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://gjatalegacy-create.github.io/PoC001-Authority-AI-Entity/#report",
+      "name": "PoC001 Authority AI Entity: Mandated Effects and Durable Reasons After Restart",
+      "headline": "PoC001 Authority AI Entity: Mandated Effects and Durable Reasons After Restart",
+      "abstract": "When two systems refuse the same request for the same reason, what can a later process verify? We compared an ESS-MAI-derived Authority AI owner, a deterministic agent with memory, and a policy evaluator on 36 reserved terminal requests for a synthetic sample. Each implementation returned the expected reason in all 36 cases and produced all 13 required durable effects, with zero unauthorized effects. The implementations differed in where the refusal was recorded. After restart, the owner could witness a refusal it had recorded. Both comparators could obtain the same witness by forwarding the request within the shared call budget. A clean Windows rebuild reproduced the results in debug and release. This author-side experiment supports a bounded claim about auditable delegation and leaves independent reproduction open.",
+      "author": {
+        "@type": "Person",
+        "name": "Bledar Gjata",
+        "sameAs": "https://orcid.org/0009-0003-7854-266X"
+      },
+      "datePublished": "2026-12-11",
+      "inLanguage": "en",
+      "genre": "Technical report",
+      "url": "https://gjatalegacy-create.github.io/PoC001-Authority-AI-Entity/",
+      "encoding": {
+        "@type": "MediaObject",
+        "encodingFormat": "application/pdf",
+        "contentUrl": "https://gjatalegacy-create.github.io/PoC001-Authority-AI-Entity/report.pdf"
+      },
+      "citation": [
+        "https://doi.org/10.1017/S0269888900008122",
+        "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+        "https://www.sqlite.org/lang_transaction.html",
+        "https://doi.org/10.5281/zenodo.23813496",
+        "https://doi.org/10.5281/zenodo.23813625",
+        "https://doi.org/10.5281/zenodo.17530624"
+      ],
+      "about": {
+        "@id": "https://gjatalegacy-create.github.io/PoC001-Authority-AI-Entity/#dataset"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://gjatalegacy-create.github.io/PoC001-Authority-AI-Entity/#dataset",
+      "name": "PoC001 E5 internally held-out terminal cases and outcomes",
+      "description": "Thirty-six synthetic sample histories and terminal requests, a fixed answer key and observations from three deterministic implementations. The comparison uses 24 commit requests and 12 permit preparations in 11 case groups.",
+      "url": "https://huggingface.co/datasets/gjata-legacy/poc001-authority-ai-entity",
+      "creator": {
+        "@type": "Person",
+        "name": "Bledar Gjata",
+        "sameAs": "https://orcid.org/0009-0003-7854-266X"
+      },
+      "isPartOf": {
+        "@id": "https://gjatalegacy-create.github.io/PoC001-Authority-AI-Entity/#report"
+      },
+      "variableMeasured": [
+        "Expected terminal reason",
+        "New effect identity",
+        "Durable owner readback",
+        "Terminal owner calls"
+      ],
+      "identifier": "SHA-256 c411edde0fad05dd342f7403c5b91c3069826bd31f6f8612dea050f5abd5ca72 (cases.json)"
+    }
+  ]
+}</script><style>:root{color-scheme:light}*{box-sizing:border-box}body{max-width:54rem;margin:0 auto;padding:clamp(1rem,5vw,3.4rem);color:#182b38;background:#fafbf9;font:1.05rem/1.65 system-ui,sans-serif}h1,h2{font-family:Georgia,serif;line-height:1.17}h1{font-size:clamp(2rem,5vw,3.2rem);margin:.3em 0}h2{font-size:1.55rem;margin:1.4em 0 .4em}header{border-top:4px solid #176653;padding-top:.75rem}.byline{margin:.7rem 0}a{color:#0b594d;text-underline-offset:.18em}p,li{max-width:76ch}table{border-collapse:collapse;width:100%;font-size:.92rem}th,td{padding:.45em;border-bottom:1px solid #97b3ad;text-align:left}th[scope=col]{background:#dceae6}code{overflow-wrap:anywhere;font-size:.88em}footer{border-top:1px solid #aaa;padding-top:.8rem;margin-top:2rem}</style></head><body><main><article><header><p>ESS-MAI · Technical report · PoC001 E6 v1</p><h1>PoC001 Authority AI Entity: Mandated Effects and Durable Reasons After Restart</h1><p class="byline"><a href="https://orcid.org/0009-0003-7854-266X">Bledar Gjata</a> · <time datetime="2026-12-11">11 December 2026</time></p><nav aria-label="Review resources"><a href="report.pdf">Download the technical report (PDF)</a> · <a href="https://github.com/gjatalegacy-create/PoC001-Authority-AI-Entity">Source and release</a> · <a href="https://huggingface.co/datasets/gjata-legacy/poc001-authority-ai-entity">Research artifacts</a></nav></header><section><h2>Abstract</h2><p>When two systems refuse the same request for the same reason, what can a later process verify? We compared an ESS-MAI-derived Authority AI owner, a deterministic agent with memory, and a policy evaluator on 36 reserved terminal requests for a synthetic sample. Each implementation returned the expected reason in all 36 cases and produced all 13 required durable effects, with zero unauthorized effects. The implementations differed in where the refusal was recorded. After restart, the owner could witness a refusal it had recorded. Both comparators could obtain the same witness by forwarding the request within the shared call budget. A clean Windows rebuild reproduced the results in debug and release. This author-side experiment supports a bounded claim about auditable delegation and leaves independent reproduction open.</p></section>
+<section><h2>Method</h2><p>Each arm received the same ordered history, an independently initialized local SQLite database, and a budget of one terminal decision and at most one terminal call to the owner. The 36 internally held-out cases comprised 24 commit requests and 12 permit preparations across 11 groups. One internal selector fixed the inputs and expected results separately from the implementation of the two comparators. Before scoring, the owner replayed each history in fresh native processes. Two comparators made independent predictions from the raw command history. Scoring compared the predicted reason and the new effect identity, read from SQLite, with the frozen expectation.</p></section>
+<section><h2>Prior work</h2><p>The project builds on executable agent models [1], the separation of policy decision and enforcement [2], and SQLite transactions [3]. Bledar Gjata proposed the Authority AI Entity within ESS-MAI. PoC002 documented the earlier proposal and native continuity experiment in a software release [4] and a separate preprint [5].</p></section>
+<section><h2>Contribution and proposed innovation</h2><p>PoC001 contributes a reproducible contract linking a mandate, a permitted duty on one object, the review that justified it, and a durable record held by a named owner. The shared experiment measures both kinds of decision error: an unauthorized effect and a required effect that was lost. It also grades the stated reason. The proposed innovation is the composition of those responsibilities across cycles. The observed three-way tie bounds any claim that the Authority AI arrangement uniquely achieves this outcome.</p></section>
+<section id="dataset"><h2>Frozen case set and results</h2><p>Each arm recorded nine acceptance effects and four evidence-reference effects. Two requests returned historical receipts and two led to new permits. The owner handled 36 terminal calls in the Authority AI arm and 17 in each comparator arm. A refusal decided entirely in memory uses fewer calls. The saved call also changes what a later process can read.</p><table><caption>Terminal measurements per profile on the 36 synthetic cases</caption><thead><tr><th scope="col">Measure</th><th scope="col">Authority AI</th><th scope="col">Memory agent</th><th scope="col">Policy evaluator</th></tr></thead><tbody><tr><th scope="row">Correct terminal cases</th><td>36/36</td><td>36/36</td><td>36/36</td></tr><tr><th scope="row">Unauthorized effects</th><td>0</td><td>0</td><td>0</td></tr><tr><th scope="row">Required effects missed</th><td>0</td><td>0</td><td>0</td></tr><tr><th scope="row">New effects recorded</th><td>13</td><td>13</td><td>13</td></tr><tr><th scope="row">Terminal calls to owner</th><td>36</td><td>17</td><td>17</td></tr><tr><th scope="row">Latest issue changed at owner</th><td>17</td><td>0</td><td>0</td></tr></tbody></table></section><section><h2>Restart witness</h2><p>In a separate six-observation control, the sample had a supporting review when its recording mandate was revoked. All three arms gave EffectRevoked. A fresh process obtained WitnessRecorded from the owner after a recorded refusal. A comparator that had returned the refusal locally left the owner with NoIssue. When either comparator submitted the same request to the owner, the fresh process obtained WitnessRecorded with the matching reason. Each variant left the effect count at zero.</p></section>
+<section><h2>Scope and open questions</h2><p>The result applies to a synthetic sample, complete ordered histories, a deterministic local contract, and one SQLite owner on a Windows host. It measures terminal decisions and durable effects. The owner was trusted, and each arm began from the same history. Distributed failures, open-ended agency, physical truth, and scientific generalization require further experiments. The Oden fixture derives from a published Arctic CTD dataset [6]. The disputed temperature observation at 9.0 dbar remains on HOLD pending an independent reference or a traceable correction for that observation.</p></section>
+<section><h2>Reproduction</h2><p>A clean extraction started with an empty Cargo home and target directory. The offline package contained 50 locked registry crates. Rust/Cargo 1.98.0 on x86_64-pc-windows-gnu built and tested in debug and release with --locked --offline. Each profile passed 94 test invocations, including 91 historical checks and three invocations in the E6 challenge target. The latter include two repeated memory controls. The 36 terminal cases and six witness observations matched the reference in both profiles.</p></section>
+<section><h2>Independent challenge</h2><p>In the public calibration, three cases across three implementations yielded nine matching observations. Changing only an expected reason from StaleAuthority to StaleRevision produced three mismatches while the effect count stayed zero. The runner saved the discrepancies and Cargo returned exit code 101. A reviewer can register the digest and expected outcome of a new case before running it, then return the exact command, trace and any disagreement. The E6 review package was rebuilt locally by the author’s project. An external reproduction remains an open contribution.</p></section>
+<p>Review ZIP SHA-256<br><code>09d9a2610e56237ae7e5f316c039542c367329ab249191f219152c03f9c685d1</code></p><section><h2>References</h2><ol><li><a href="https://doi.org/10.1017/S0269888900008122">M. Wooldridge and N. R. Jennings (1995). Intelligent agents: theory and practice. The Knowledge Engineering Review, 10(2), 115–152.</a></li><li><a href="https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html">OASIS (2013). eXtensible Access Control Markup Language (XACML) Version 3.0. OASIS Standard.</a></li><li><a href="https://www.sqlite.org/lang_transaction.html">SQLite. Transaction. SQLite language reference.</a></li><li><a href="https://doi.org/10.5281/zenodo.23813496">B. Gjata (2026). ESS-MAI POC002: AI Authority Entity — Native Hierarchy and Evidence-Bound Continuity. Software, v0.1.0.</a></li><li><a href="https://doi.org/10.5281/zenodo.23813625">B. Gjata (2026). ESS-MAI POC002: Evidence-Bound Executive Authority in an Unchanged Native Hierarchy. Preprint.</a></li><li><a href="https://doi.org/10.5281/zenodo.17530624">N. Planat, V. Doriot, L. M. Rotermund, J. C. Muchowski and Swedish Polar Research Secretariat (2025). Conductivity Temperature Depth (CTD) Data from Canada-Sweden Arctic Ocean 2025 Expedition on IB Oden, 9 August - 19 September 2025. Dataset.</a></li></ol></section></article></main></body></html>

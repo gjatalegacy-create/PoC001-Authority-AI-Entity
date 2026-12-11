@@ -1,0 +1,43 @@
+{
+  "authority": "authority-001",
+  "scope": {
+    "case": "case-001",
+    "object": "sample-7",
+    "duty": "record-acceptance",
+    "proposition": "reading-le-50",
+    "revision": 0,
+    "unit": "sample-unit"
+  },
+  "records": [
+    {
+      "receipt": "receipt-A",
+      "origin": "obs-a",
+      "source": "sensor-a",
+      "scope": {
+        "case": "case-001",
+        "object": "sample-7",
+        "duty": "record-acceptance",
+        "proposition": "reading-le-50",
+        "revision": 0,
+        "unit": "sample-unit"
+      },
+      "low": 49,
+      "high": 50
+    },
+    {
+      "receipt": "receipt-B",
+      "origin": "obs-b",
+      "source": "sensor-b",
+      "scope": {
+        "case": "case-001",
+        "object": "sample-7",
+        "duty": "record-acceptance",
+        "proposition": "reading-le-50",
+        "revision": 0,
+        "unit": "sample-unit"
+      },
+      "low": 51,
+      "high": 52
+    }
+  ]
+}
