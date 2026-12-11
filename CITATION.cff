@@ -14,9 +14,9 @@ url: https://github.com/gjatalegacy-create/PoC001-Authority-AI-Entity/releases/t
 references:
   - type: software
     authors: [{family-names: Gjata, given-names: Bledar}]
-    title: "ESS-MAI POC002 AI Authority Entity (historical software)"
+    title: "ESS-MAI POC002: AI Authority Entity — Native Hierarchy and Evidence-Bound Continuity"
     doi: 10.5281/zenodo.23813496
   - type: report
     authors: [{family-names: Gjata, given-names: Bledar}]
-    title: "ESS-MAI POC002 AI Authority Entity (historical technical report)"
+    title: "ESS-MAI POC002: Evidence-Bound Executive Authority in an Unchanged Native Hierarchy"
     doi: 10.5281/zenodo.23813625
