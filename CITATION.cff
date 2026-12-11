@@ -6,6 +6,7 @@ authors:
   - family-names: Gjata
     given-names: Bledar
     orcid: 'https://orcid.org/0009-0003-7854-266X'
+doi: '10.5281/zenodo.25077288'
 version: '1.0.0'
 date-released: 2026-12-11
 license: [Apache-2.0, CC-BY-4.0]

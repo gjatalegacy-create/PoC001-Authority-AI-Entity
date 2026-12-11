@@ -37,7 +37,7 @@ Archive SHA-256 is `09d9a2610e56237ae7e5f316c039542c367329ab249191f219152c03f9c6
 
 ## Authorship, prior work and citation
 
-**Bledar Gjata (Gjata Legacy)** proposed the ESS-MAI Authority AI Entity. Cite this release as *PoC001 Authority AI Entity: Mandated Effects and Durable Reasons After Restart*, v1.0.0 (2026). For this version, use the GitHub release or the DOI when issued for it. [Author ORCID](https://orcid.org/0009-0003-7854-266X) · [Versioned release](https://github.com/gjatalegacy-create/PoC001-Authority-AI-Entity/releases/tag/v1.0.0)
+**Bledar Gjata (Gjata Legacy)** proposed the ESS-MAI Authority AI Entity. Cite this release as *PoC001 Authority AI Entity: Mandated Effects and Durable Reasons After Restart*, v1.0.0 (2026). Cite the [versioned software record on Zenodo](https://doi.org/10.5281/zenodo.25077288) using **10.5281/zenodo.25077288**. [Author ORCID](https://orcid.org/0009-0003-7854-266X) · [Versioned release](https://github.com/gjatalegacy-create/PoC001-Authority-AI-Entity/releases/tag/v1.0.0)
 
 - Historical PoC002 provided the earlier executable authority hierarchy and associated technical report. [PoC002 software DOI](https://doi.org/10.5281/zenodo.23813496) · [PoC002 report DOI](https://doi.org/10.5281/zenodo.23813625)
 - The Oden CTD observations are credited to Noémie Planat, Vincent Doriot, Lina M. Rotermund, Julia C. Muchowski and the Swedish Polar Research Secretariat. [Original data](https://doi.org/10.5281/zenodo.17530624)
